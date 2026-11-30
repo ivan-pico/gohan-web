@@ -243,6 +243,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
 .post:nth-child(4n+4){--accent:var(--rice-glow)}
 .post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .8rem}
 .post time{font-size:.85rem;font-weight:700;color:var(--hanko);letter-spacing:.02em}
+.post-updated{font-size:.78rem;color:var(--ink-soft)}
 .post-project{font-size:.78rem;font-weight:700;letter-spacing:.04em;padding:.15rem .6rem;border-radius:999px;background:var(--bg);border:1.5px solid var(--pearl);color:var(--ink-soft)}
 .post-body{display:flex;flex-direction:column;gap:.7rem;max-width:72ch}
 .post h3{font-size:1.25rem}
@@ -365,7 +366,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "mainEntity": {
     "@id": "https://gohan.cat/es/#projectes"
    },
-   "dateModified": "2026-11-28T12:00:00+01:00"
+   "dateModified": "2026-11-30T12:00:00+01:00"
   },
   {
    "@type": "ItemList",
@@ -381,7 +382,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       "@id": "https://gohan.cat/es/#projecte-overworking",
       "name": "Overworking",
       "url": "https://overworking.gohan.cat/",
-      "description": "Juego cooperativo frenético para 1 o 2 jugadores en una oficina de programadores: programa, compila, testea y despliega features antes de que caduque el ticket o arda el servidor.",
+      "description": "Juego cooperativo frenético para 1 o 2 jugadores en una oficina de programadores: programa, compila, testea y despliega features antes de que caduque el ticket o arda el servidor. Ahora también en el móvil.",
       "image": "https://gohan.cat/img/projectes/overworking.webp",
       "author": {
        "@id": "https://gohan.cat/#ivan-pico"
@@ -466,7 +467,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "url": "https://gohan.cat/es/#noticia-overworking",
    "headline": "OVERWORKING: el caos de una oficina de programadores convertido en juego cooperativo",
    "datePublished": "2026-11-27T12:00:00+01:00",
-   "dateModified": "2026-11-27T12:00:00+01:00",
+   "dateModified": "2026-11-30T12:00:00+01:00",
    "inLanguage": "es",
    "author": {
     "@id": "https://gohan.cat/#ivan-pico"
@@ -481,7 +482,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "isPartOf": {
     "@id": "https://gohan.cat/es/#webpage"
    },
-   "description": "Ya se puede jugar a OVERWORKING, un juego cooperativo a contrarreloj para el navegador en el que hay que servir features a los clientes antes de que se acabe el tiempo. Para 1 o 2 jugadores, con teclado o mando.",
+   "description": "Ya se puede jugar a OVERWORKING, un juego cooperativo a contrarreloj para el navegador en el que hay que servir features a los clientes antes de que se acabe el tiempo. Para 1 o 2 jugadores, con teclado, mando o, desde la v1.1.0, pantalla táctil en el móvil.",
    "about": {
     "@id": "https://gohan.cat/es/#projecte-overworking"
    }
@@ -786,7 +787,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
               <span class="tag game" data-i18n="tag.game">Juego</span>
             </div>
             <h3>Overworking <small lang="ja">残業</small></h3>
-            <p data-i18n="ow.card">Juego cooperativo frenético para 1 o 2 jugadores en una oficina de programadores: programa, compila, testea y despliega features antes de que caduque el ticket o arda el servidor.</p>
+            <p data-i18n="ow.card">Juego cooperativo frenético para 1 o 2 jugadores en una oficina de programadores: programa, compila, testea y despliega features antes de que caduque el ticket o arda el servidor. Ahora también en el móvil.</p>
             <p class="domain">overworking.gohan.cat</p>
             <div class="card-actions">
               <a class="card-open" href="https://overworking.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.open">Abrir la app</span><span class="sr-only">: Overworking<span data-i18n="newtab"> (se abre en una pestaña nueva)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
@@ -842,20 +843,21 @@ section{scroll-margin-top:var(--header-offset,80px)}
         <p data-i18n="news.intro">Lanzamientos y novedades de cada proyecto.</p>
       </div>
       <div class="posts">
-        <article class="post" id="noticia-overworking" aria-labelledby="nt-ow">
+        <article class="post" id="noticia-overworking" data-modified="2026-11-30" aria-labelledby="nt-ow">
           <div class="post-meta">
             <time datetime="2026-11-27" data-i18n-date>27 de noviembre de 2026</time>
             <span class="post-project">Overworking</span>
+            <span class="post-updated" data-i18n="ow.upd">Actualizado: 30 de noviembre de 2026 · v1.1.0 con soporte para móvil</span>
           </div>
           <div class="post-body">
             <h3 id="nt-ow" data-i18n="ow.title">OVERWORKING: el caos de una oficina de programadores convertido en juego cooperativo</h3>
-            <p data-i18n="ow.sum">Ya se puede jugar a OVERWORKING, un juego cooperativo a contrarreloj para el navegador en el que hay que servir features a los clientes antes de que se acabe el tiempo. Para 1 o 2 jugadores, con teclado o mando.</p>
+            <p data-i18n="ow.sum">Ya se puede jugar a OVERWORKING, un juego cooperativo a contrarreloj para el navegador en el que hay que servir features a los clientes antes de que se acabe el tiempo. Para 1 o 2 jugadores, con teclado, mando o, desde la v1.1.0, pantalla táctil en el móvil.</p>
             <details class="post-more">
               <summary aria-describedby="nt-ow"><span class="when-closed" data-i18n="more">Leer más</span><span class="when-open" data-i18n="less">Ocultar el texto</span> <svg aria-hidden="true"><use href="#chev"/></svg></summary>
               <div class="post-full">
                 <p data-i18n="ow.b1">OVERWORKING es un juego cooperativo de estilo «cocina frenética» ambientado en una oficina de programadores. Los «platos» son features que piden los clientes: hay que coger la spec de la impresora, programarla en el escritorio, compilarla en el servidor de build, testearla, meterla en un Pull Request y desplegarla antes de que caduque el ticket. Todo ello mientras los servidores arden por un SEGFAULT, se escapan bugs, se acaba el café y el mánager pregunta si tienes «5 minutitos».</p>
-                <p data-i18n="ow.b2">El juego tiene cinco niveles, desde El Garaje (con tutorial guiado) hasta Viernes 17:59 · Deploy Day, cuatro dificultades (Becario, Junior, Senior y Rockstar) y puntuación de una a tres estrellas. Se puede jugar en solitario, alternando entre dos devs, o en cooperativo local para dos, con teclado o mando. El progreso se guarda en el navegador.</p>
-                <p data-i18n="ow.b3">Está hecho con HTML5 Canvas y JavaScript puro, sin dependencias ni proceso de compilación: todos los gráficos y el audio se generan por código (Web Audio). Incluye soporte para mandos (Gamepad API), manifest de aplicación instalable y un panel de desarrollador (F9) para ajustar el equilibrio del juego en tiempo real.</p>
+                <p data-i18n="ow.b2">El juego tiene cinco niveles, desde El Garaje (con tutorial guiado) hasta Viernes 17:59 · Deploy Day, cuatro dificultades (Becario, Junior, Senior y Rockstar) y puntuación de una a tres estrellas. Se puede jugar en solitario, alternando entre dos devs, o en cooperativo local para dos, con teclado o mando (en el móvil, el modo de dos jugadores necesita dos mandos o un teclado). En el móvil se juega en horizontal, con joystick y botones táctiles. El progreso se guarda en el navegador.</p>
+                <p data-i18n="ow.b3">Está hecho con HTML5 Canvas y JavaScript puro, sin dependencias ni proceso de compilación: todos los gráficos y el audio se generan por código (Web Audio). Incluye soporte para mandos (Gamepad API) y un panel de desarrollador (F9) para ajustar el equilibrio del juego en tiempo real. La versión 1.1.0 añade los controles táctiles y una calidad gráfica automática que baja en equipos lentos. Se puede añadir a la pantalla de inicio, pero hace falta conexión para jugar.</p>
                 <a class="btn btn-ghost" href="https://overworking.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.open">Abrir la app</span><span class="sr-only">: Overworking<span data-i18n="newtab"> (se abre en una pestaña nueva)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
               </div>
             </details>
@@ -994,7 +996,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'card.open': "Obre l'app",
       'card.news': "Llegeix la notícia",
       'newtab': " (s'obre en una pestanya nova)",
-      'ow.card': "Joc cooperatiu frenètic per a 1 o 2 jugadors en una oficina de programadors: programa, compila, testeja i desplega features abans que caduqui el tiquet o cremi el servidor.",
+      'ow.card': "Joc cooperatiu frenètic per a 1 o 2 jugadors en una oficina de programadors: programa, compila, testeja i desplega features abans que caduqui el tiquet o cremi el servidor. Ara també al mòbil.",
       'cl.card': "Llibreta d'economia domèstica per apuntar ingressos i despeses, veure'n el resum per categories i automatitzar pagaments periòdics, amb les dades xifrades només al teu dispositiu.",
       'vc.card': "Web de lloguer d'una furgoneta camper des de Barcelona, amb tarifes per temporada, destinacions europees suggerides i un formulari de reserva que calcula el preu segons les dates.",
       'shot.ow': "Captura de la pantalla de títol d'Overworking",
@@ -1005,10 +1007,11 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'more': "Llegeix més",
       'less': "Amaga el text",
       'ow.title': "OVERWORKING: el caos d'una oficina de programadors convertit en joc cooperatiu",
-      'ow.sum': "Ja es pot jugar a OVERWORKING, un joc cooperatiu a contrarellotge per al navegador on cal servir features als clients abans que s'acabi el temps. Per a 1 o 2 jugadors, amb teclat o comandament.",
+      'ow.sum': "Ja es pot jugar a OVERWORKING, un joc cooperatiu a contrarellotge per al navegador on cal servir features als clients abans que s'acabi el temps. Per a 1 o 2 jugadors, amb teclat, comandament o, des de la v1.1.0, pantalla tàctil al mòbil.",
       'ow.b1': "OVERWORKING és un joc cooperatiu d'estil «cuina frenètica» ambientat en una oficina de programadors. Els «plats» són features que demanen els clients: cal agafar l'spec de la impressora, programar-la a l'escriptori, compilar-la al servidor de build, testejar-la, ficar-la en un Pull Request i desplegar-la abans que caduqui el tiquet. Tot plegat mentre els servidors s'encenen per un SEGFAULT, s'escapen bugs, s'acaba el cafè i el mànager pregunta si tens «5 minutets».",
-      'ow.b2': "El joc té cinc nivells, des del Garatge (amb tutorial guiat) fins al Divendres 17:59 · Deploy Day, quatre dificultats (Becari, Júnior, Sènior i Rockstar) i puntuació d'una a tres estrelles. Es pot jugar sol, alternant entre dos devs, o en cooperatiu local per a dos, amb teclat o comandament. El progrés es desa al navegador.",
-      'ow.b3': "Està fet amb HTML5 Canvas i JavaScript pur, sense dependències ni procés de compilació: tots els gràfics i l'àudio es generen per codi (Web Audio). Inclou suport per a comandaments (Gamepad API), manifest d'aplicació instal·lable i un panell de desenvolupador (F9) per ajustar l'equilibri del joc en temps real.",
+      'ow.b2': "El joc té cinc nivells, des del Garatge (amb tutorial guiat) fins al Divendres 17:59 · Deploy Day, quatre dificultats (Becari, Júnior, Sènior i Rockstar) i puntuació d'una a tres estrelles. Es pot jugar sol, alternant entre dos devs, o en cooperatiu local per a dos, amb teclat o comandament (al mòbil, el mode de dos jugadors necessita dos comandaments o un teclat). Al mòbil es juga en horitzontal, amb joystick i botons tàctils. La interfície del joc és en castellà. El progrés es desa al navegador.",
+      'ow.upd': "Actualitzat: 30 de novembre de 2026 · v1.1.0 amb suport per a mòbil",
+      'ow.b3': "Està fet amb HTML5 Canvas i JavaScript pur, sense dependències ni procés de compilació: tots els gràfics i l'àudio es generen per codi (Web Audio). Inclou suport per a comandaments (Gamepad API) i un panell de desenvolupador (F9) per ajustar l'equilibri del joc en temps real. La versió 1.1.0 hi afegeix els controls tàctils i una qualitat gràfica automàtica que s'abaixa en equips lents. Es pot afegir a la pantalla d'inici, però cal connexió per jugar-hi.",
       'cl.title': "Casa en orden: els comptes de casa, privats i al navegador",
       'cl.sum': "Publiquem Casa en orden, una aplicació web per portar l'economia familiar que guarda totes les dades xifrades al dispositiu, sense comptes al núvol ni servidor.",
       'cl.b1': "Casa en orden és una aplicació per registrar els moviments econòmics de la llar. Permet anotar una despesa en segons (import, categoria i data), afegir ingressos, assignar-los a «àmbits» per seguir per separat una activitat concreta i consultar un tauler amb ingressos, despeses, saldo i distribució per categories, amb filtres per període, tipus, categoria i text. També admet regles recurrents (diàries, setmanals, mensuals o anuals) que generen automàticament els moviments vençuts.",
@@ -1066,7 +1069,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'card.open': "Abrir la app",
       'card.news': "Leer la noticia",
       'newtab': " (se abre en una pestaña nueva)",
-      'ow.card': "Juego cooperativo frenético para 1 o 2 jugadores en una oficina de programadores: programa, compila, testea y despliega features antes de que caduque el ticket o arda el servidor.",
+      'ow.card': "Juego cooperativo frenético para 1 o 2 jugadores en una oficina de programadores: programa, compila, testea y despliega features antes de que caduque el ticket o arda el servidor. Ahora también en el móvil.",
       'cl.card': "Libreta de economía doméstica para apuntar ingresos y gastos, ver su resumen por categorías y automatizar pagos periódicos, con los datos cifrados solo en tu dispositivo.",
       'vc.card': "Web de alquiler de una furgoneta camper desde Barcelona, con tarifas por temporada, destinos europeos sugeridos y un formulario de reserva que calcula el precio según las fechas.",
       'shot.ow': "Captura de la pantalla de título de Overworking",
@@ -1077,10 +1080,11 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'more': "Leer más",
       'less': "Ocultar el texto",
       'ow.title': "OVERWORKING: el caos de una oficina de programadores convertido en juego cooperativo",
-      'ow.sum': "Ya se puede jugar a OVERWORKING, un juego cooperativo a contrarreloj para el navegador en el que hay que servir features a los clientes antes de que se acabe el tiempo. Para 1 o 2 jugadores, con teclado o mando.",
+      'ow.sum': "Ya se puede jugar a OVERWORKING, un juego cooperativo a contrarreloj para el navegador en el que hay que servir features a los clientes antes de que se acabe el tiempo. Para 1 o 2 jugadores, con teclado, mando o, desde la v1.1.0, pantalla táctil en el móvil.",
       'ow.b1': "OVERWORKING es un juego cooperativo de estilo «cocina frenética» ambientado en una oficina de programadores. Los «platos» son features que piden los clientes: hay que coger la spec de la impresora, programarla en el escritorio, compilarla en el servidor de build, testearla, meterla en un Pull Request y desplegarla antes de que caduque el ticket. Todo ello mientras los servidores arden por un SEGFAULT, se escapan bugs, se acaba el café y el mánager pregunta si tienes «5 minutitos».",
-      'ow.b2': "El juego tiene cinco niveles, desde El Garaje (con tutorial guiado) hasta Viernes 17:59 · Deploy Day, cuatro dificultades (Becario, Junior, Senior y Rockstar) y puntuación de una a tres estrellas. Se puede jugar en solitario, alternando entre dos devs, o en cooperativo local para dos, con teclado o mando. El progreso se guarda en el navegador.",
-      'ow.b3': "Está hecho con HTML5 Canvas y JavaScript puro, sin dependencias ni proceso de compilación: todos los gráficos y el audio se generan por código (Web Audio). Incluye soporte para mandos (Gamepad API), manifest de aplicación instalable y un panel de desarrollador (F9) para ajustar el equilibrio del juego en tiempo real.",
+      'ow.b2': "El juego tiene cinco niveles, desde El Garaje (con tutorial guiado) hasta Viernes 17:59 · Deploy Day, cuatro dificultades (Becario, Junior, Senior y Rockstar) y puntuación de una a tres estrellas. Se puede jugar en solitario, alternando entre dos devs, o en cooperativo local para dos, con teclado o mando (en el móvil, el modo de dos jugadores necesita dos mandos o un teclado). En el móvil se juega en horizontal, con joystick y botones táctiles. El progreso se guarda en el navegador.",
+      'ow.upd': "Actualizado: 30 de noviembre de 2026 · v1.1.0 con soporte para móvil",
+      'ow.b3': "Está hecho con HTML5 Canvas y JavaScript puro, sin dependencias ni proceso de compilación: todos los gráficos y el audio se generan por código (Web Audio). Incluye soporte para mandos (Gamepad API) y un panel de desarrollador (F9) para ajustar el equilibrio del juego en tiempo real. La versión 1.1.0 añade los controles táctiles y una calidad gráfica automática que baja en equipos lentos. Se puede añadir a la pantalla de inicio, pero hace falta conexión para jugar.",
       'cl.title': "Casa en orden: las cuentas de casa, privadas y en el navegador",
       'cl.sum': "Publicamos Casa en orden, una aplicación web para llevar la economía familiar que guarda todos los datos cifrados en el dispositivo, sin cuentas en la nube ni servidor.",
       'cl.b1': "Casa en orden es una aplicación para registrar los movimientos económicos del hogar. Permite anotar un gasto en segundos (importe, categoría y fecha), añadir ingresos, asignarlos a «ámbitos» para seguir por separado una actividad concreta y consultar un panel con ingresos, gastos, saldo y reparto por categorías, con filtros por periodo, tipo, categoría y texto. También admite reglas recurrentes (diarias, semanales, mensuales o anuales) que generan automáticamente los movimientos vencidos.",

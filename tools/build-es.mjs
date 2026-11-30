@@ -153,6 +153,7 @@ function readContent(html) {
     news.push({
       id: post.match(/id="([^"]+)"/)[1],
       date: post.match(/<time datetime="([^"]+)"/)[1],
+      modified: (post.match(/data-modified="([^"]+)"/) || [])[1],
       titleKey: post.match(/<h3[^>]*data-i18n="([^"]+)"/)[1],
       sumKey: (post.match(/<p data-i18n="([\w.]+\.sum)"/) || [])[1],
     });
@@ -209,7 +210,7 @@ function buildJsonLd(content, dict, lang) {
       url: page + '#' + n.id,
       headline: stripTags(dict[n.titleKey]),
       datePublished: isoDateTime(n.date),
-      dateModified: isoDateTime(n.date),
+      dateModified: isoDateTime(n.modified || n.date),
       inLanguage: lang,
       author: { '@id': PERSON['@id'] },
       publisher: { '@id': PERSON['@id'] },
