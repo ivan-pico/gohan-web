@@ -38,10 +38,12 @@ Objectiu: que gohan.cat aparegui als cercadors i que les visites acabin al perfi
 - **Dades estructurades JSON-LD** (`@graph`), generades a partir del contingut visible:
   - `Person` Ivan Picó, que és l'entitat central (`@id https://gohan.cat/#ivan-pico`): `jobTitle` «Project Manager Tècnic/Técnico», `url` ivanpico.com i `sameAs` LinkedIn, GitHub i ivanpico.com.
   - `WebSite` i `WebPage`, amb `author`, `creator`, `publisher` i `about` apuntant a la Person.
-  - `ItemList` dels 3 projectes:
+  - `ItemList` dels 5 projectes:
     - Overworking com a `VideoGame`, amb jugadors 1–2, cooperatiu i gratuït.
     - Cost-Ledger com a `WebApplication` (FinanceApplication, gratuïta).
     - Viajar con Camper com a `WebSite` (sense oferta gratuïta perquè és un lloguer).
+    - ia-metrics com a `WebApplication` (DeveloperApplication, gratuïta).
+    - Moments Viajes com a `WebSite` (sense oferta gratuïta perquè és un servei).
   - Un `BlogPosting` per notícia (titular, data, autor, imatge i idioma).
 - **robots.txt** (ho permet tot i apunta al sitemap) i **sitemap.xml** amb `/` i `/es/`, alternates `xhtml:link` i `lastmod`.
 - **Icones**:
@@ -84,7 +86,7 @@ Afegeix les claus a `ca` i `es` i executa el build. El `BlogPosting` es crea sol
 
 ### Afegir un projecte
 
-1. Copia una targeta `<article class="card">`. La clau de la descripció ha d'acabar en `.card` i l'etiqueta ha de ser `tag game` o `tag app`.
+1. Copia una targeta `<article class="card">`. La clau de la descripció ha d'acabar en `.card` i l'etiqueta ha de ser `tag game` o `tag app`. Per a un web (no una app), el text de l'etiqueta és «Web» (`tag.web`, amb classe `tag app`) i el botó, «Obre la web» (`card.openweb`).
 2. Afegeix la captura a `img/projectes/nom.webp` (1200×750) i `nom-480.webp` (480×300).
 3. Afegeix el projecte a `PROJECT_META` de `tools/build-es.mjs`, amb el tipus, la categoria, si és gratuït i el nombre de jugadors. Sense entrada, el script dedueix el tipus de l'etiqueta.
 

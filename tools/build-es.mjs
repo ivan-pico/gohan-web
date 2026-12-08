@@ -27,6 +27,8 @@ const PROJECT_META = {
   'https://overworking.gohan.cat/': { type: 'VideoGame', category: 'GameApplication', free: true, players: [1, 2], playMode: ['SinglePlayer', 'CoOp'] },
   'https://cost-ledger.gohan.cat/': { type: 'WebApplication', category: 'FinanceApplication', free: true, alternateName: 'Casa en orden' },
   'https://viajarconcamper.com/': { type: 'WebSite', free: false, languages: ['es', 'en'] },
+  'https://ia-metrics.gohan.cat/': { type: 'WebApplication', category: 'DeveloperApplication', free: true, languages: ['es'] },
+  'https://momentsviajes.gohan.cat/': { type: 'WebSite', free: false, languages: ['es'] },
 };
 const PERSON = {
   '@type': 'Person',
