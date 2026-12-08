@@ -247,6 +247,10 @@ section{scroll-margin-top:var(--header-offset,80px)}
 .post-body{display:flex;flex-direction:column;gap:.7rem;max-width:72ch}
 .post h3{font-size:1.25rem}
 .post p{color:var(--ink-soft);font-size:.98rem}
+.post p strong{color:var(--ink)}
+.post p a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--hanko);text-decoration-thickness:1.5px;text-underline-offset:3px;overflow-wrap:break-word}
+.post p a:hover{color:var(--hanko)}
+.post p a:focus-visible{outline:2px solid var(--hanko);outline-offset:2px;border-radius:3px}
 .post-more summary{display:inline-flex;align-items:center;gap:.35rem;font-weight:700;font-size:.92rem;color:var(--ink);cursor:pointer;list-style:none;padding:.25rem 0;border-radius:8px}
 .post-more summary::-webkit-details-marker{display:none}
 .post-more summary:hover{color:var(--hanko)}
@@ -540,7 +544,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "@type": "BlogPosting",
    "@id": "https://gohan.cat/#noticia-momentsviajes",
    "url": "https://gohan.cat/#noticia-momentsviajes",
-   "headline": "Moments Viajes: viatges a mida i un blog amb aire d'àlbum de fotos",
+   "headline": "Moments Viajes: viatges a mida dissenyats per una persona",
    "datePublished": "2026-12-08T12:00:00+01:00",
    "dateModified": "2026-12-08T12:00:00+01:00",
    "inLanguage": "ca",
@@ -557,7 +561,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "isPartOf": {
     "@id": "https://gohan.cat/#webpage"
    },
-   "description": "Publiquem el web de Moments Viajes, una travel planner que dissenya viatges a mida. El web continua en desenvolupament.",
+   "description": "El gran valor de Moments Viajes és que els viatges els dissenya una persona: una travel planner que t'escolta, entén com t'agrada viatjar i prepara una ruta a mida per a tu. Ja en pots visitar el web.",
    "about": {
     "@id": "https://gohan.cat/#projecte-momentsviajes"
    }
@@ -980,39 +984,42 @@ section{scroll-margin-top:var(--header-offset,80px)}
         <p data-i18n="news.intro">Llançaments i novetats de cada projecte.</p>
       </div>
       <div class="posts">
-        <article class="post" id="noticia-ia-metrics" aria-labelledby="nt-ia">
+        <article class="post" id="noticia-ia-metrics" data-modified="2026-12-08" aria-labelledby="nt-ia">
           <div class="post-meta">
             <time datetime="2026-12-08" data-i18n-date>8 de desembre de 2026</time>
             <span class="post-project">ia-metrics</span>
           </div>
           <div class="post-body">
             <h3 id="nt-ia" data-i18n="ia.title">ia-metrics: quant i com es fa servir Claude Code, en un panell</h3>
-            <p data-i18n="ia.sum">Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'OpenTelemetry i el presenta amb dades seudonimitzades.</p>
+            <p data-i18n="ia.sum">Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'<a href="https://opentelemetry.io/" target="_blank" rel="noopener">OpenTelemetry</a> i el presenta amb dades seudonimitzades.</p>
             <details class="post-more">
               <summary aria-describedby="nt-ia"><span class="when-closed" data-i18n="more">Llegeix més</span><span class="when-open" data-i18n="less">Amaga el text</span> <svg aria-hidden="true"><use href="#chev"/></svg></summary>
               <div class="post-full">
-                <p data-i18n="ia.b1">ia-metrics recull la telemetria de Claude Code i la converteix en un panell: resum del període amb consultes, cost real, valor equivalent a l'API, tokens, memòria cau i latència; anàlisi per model, origen, sessió, usuari i projecte; previsió de despesa i una documentació que explica cada mètrica.</p>
-                <p data-i18n="ia.b2">La versió pública és de només lectura i està pensada per ensenyar què es pot mesurar. Els usuaris apareixen amb un seudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.</p>
-                <p data-i18n="ia.b3">Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les seudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.</p>
+                <p data-i18n="ia.b1"><strong>Per què mesurar-ho?</strong> El cost dels assistents de programació ja és un tema de pressupost. <a href="https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/" target="_blank" rel="noopener">Uber va esgotar en quatre mesos el pressupost anual d'IA</a> i ha posat un límit de 1.500 dòlars al mes per persona i per eina de programació, ampliable amb permís. Sense dades, és difícil saber on se'n va la despesa.</p>
+                <p data-i18n="ia.b2">ia-metrics recull la telemetria de Claude Code i la converteix en un panell: resum del període amb consultes, cost real, valor equivalent a l'API, tokens, memòria cau i latència; anàlisi per model, origen, sessió, usuari i projecte; previsió de despesa i una documentació que explica cada mètrica.</p>
+                <p data-i18n="ia.b3"><strong>Com es compara amb altres opcions?</strong> La base és la <a href="https://code.claude.com/docs/es/monitoring-usage" target="_blank" rel="noopener">telemetria oficial de Claude Code</a>. Si només vols informes ràpids al terminal, <a href="https://github.com/ryoppippi/ccusage" target="_blank" rel="noopener">ccusage</a> els genera a partir dels registres locals, sense muntar res més. Si ja treballes amb Prometheus, hi ha <a href="https://grafana.com/grafana/dashboards/25255" target="_blank" rel="noopener">taulers per a Grafana</a> fets per la comunitat. ia-metrics va per un altre camí: un web estàtic que es pot publicar i ensenyar, amb les dades seudonimitzades.</p>
+                <p data-i18n="ia.b4">La versió pública mostra <strong>dades reals del meu ús</strong> de Claude Code. És de només lectura i està pensada per ensenyar què es pot mesurar. L'usuari apareix amb un seudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.</p>
+                <p data-i18n="ia.b5">Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les seudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.</p>
                 <a class="btn btn-ghost" href="https://ia-metrics.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.open">Obre l'app</span><span class="sr-only">: ia-metrics<span data-i18n="newtab"> (s'obre en una pestanya nova)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
               </div>
             </details>
           </div>
         </article>
-        <article class="post" id="noticia-momentsviajes" aria-labelledby="nt-mv">
+        <article class="post" id="noticia-momentsviajes" data-modified="2026-12-08" aria-labelledby="nt-mv">
           <div class="post-meta">
             <time datetime="2026-12-08" data-i18n-date>8 de desembre de 2026</time>
             <span class="post-project">Moments Viajes</span>
           </div>
           <div class="post-body">
-            <h3 id="nt-mv" data-i18n="mv.title">Moments Viajes: viatges a mida i un blog amb aire d'àlbum de fotos</h3>
-            <p data-i18n="mv.sum">Publiquem el web de Moments Viajes, una travel planner que dissenya viatges a mida. El web continua en desenvolupament.</p>
+            <h3 id="nt-mv" data-i18n="mv.title">Moments Viajes: viatges a mida dissenyats per una persona</h3>
+            <p data-i18n="mv.sum">El gran valor de Moments Viajes és que els viatges els dissenya una persona: una travel planner que t'escolta, entén com t'agrada viatjar i prepara una ruta a mida per a tu. Ja en pots visitar el web.</p>
             <details class="post-more">
               <summary aria-describedby="nt-mv"><span class="when-closed" data-i18n="more">Llegeix més</span><span class="when-open" data-i18n="less">Amaga el text</span> <svg aria-hidden="true"><use href="#chev"/></svg></summary>
               <div class="post-full">
                 <p data-i18n="mv.b1">Moments Viajes prepara una guia personalitzada amb la ruta dia a dia, allotjaments, transports, restaurants i activitats. Les reserves les fa el mateix client, al seu nom, amb les recomanacions de la guia.</p>
-                <p data-i18n="mv.b2">El web explica el servei pas a pas, respon les preguntes més habituals i té un blog amb entrades de destinacions com Kyoto, Islàndia, la Toscana, Marràqueix, les Lofoten, Lisboa i Bali, presentades com fotos Polaroid. El contingut és en castellà.</p>
-                <p data-i18n="mv.b3">És un web estàtic fet amb HTML, CSS i JavaScript sense frameworks ni procés de compilació, amb les tipografies allotjades al mateix lloc i sense cookies ni analítica.</p>
+                <p data-i18n="mv.b2"><strong>El valor del tracte personal.</strong> Avui pots demanar un itinerari a <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>, <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a> o <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>. A Moments Viajes, en canvi, parles amb algú que fa preguntes, escolta les respostes i decideix amb criteri propi què encaixa amb tu. El sector també defensa aquest valor: al <a href="https://www.democrata.es/economia/las-agencias-de-viajes-reivindican-el-trato-humano-frente-al-auge-de-la-inteligencia-artificial/" target="_blank" rel="noopener">primer congrés nacional d'agències de viatges</a>, la IA es va presentar com a eina de suport i no com a substitut, i el tracte personal com a diferència.</p>
+                <p data-i18n="mv.b3">El web explica el servei pas a pas, respon les preguntes més habituals i té un blog amb entrades de destinacions com <a href="https://kyoto.travel/en/" target="_blank" rel="noopener">Kyoto</a>, <a href="https://www.visiticeland.com/" target="_blank" rel="noopener">Islàndia</a>, la <a href="https://www.visittuscany.com/en/" target="_blank" rel="noopener">Toscana</a>, Marràqueix, les Lofoten, <a href="https://www.visitlisboa.com/en" target="_blank" rel="noopener">Lisboa</a> i Bali. El contingut és en castellà.</p>
+                <p data-i18n="mv.b4">És un web estàtic fet amb HTML, CSS i JavaScript sense frameworks ni procés de compilació, amb les tipografies allotjades al mateix lloc i sense cookies ni analítica.</p>
                 <a class="btn btn-ghost" href="https://momentsviajes.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.openweb">Obre la web</span><span class="sr-only">: Moments Viajes<span data-i18n="newtab"> (s'obre en una pestanya nova)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
               </div>
             </details>
@@ -1204,15 +1211,18 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'vc.b2': "L'objectiu és que el client pugui consultar preus i enviar una sol·licitud de reserva en pocs minuts. Un calendari distingeix temporada alta, mitjana i baixa, amb un preu per dia per a cadascuna; el formulari de reserva calcula el total segons les dates triades, exigeix un mínim de quatre dies i recull dades de viatgers, conductor, mascota i cadiretes infantils. Tot el contingut està en castellà i anglès.",
       'vc.b3': "S'ha desenvolupat amb React 18, TypeScript i Vite, amb Tailwind CSS i components shadcn/ui (Radix), React Router, react-day-picker i date-fns per als calendaris, i react-helmet-async per al SEO amb dades estructurades. Les sol·licituds s'envien a MailerLite, amb hCaptcha, i hi ha un bàner de consentiment de cookies. El projecte va néixer amb Lovable.",
       'ia.title': "ia-metrics: quant i com es fa servir Claude Code, en un panell",
-      'ia.sum': "Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'OpenTelemetry i el presenta amb dades seudonimitzades.",
-      'ia.b1': "ia-metrics recull la telemetria de Claude Code i la converteix en un panell: resum del període amb consultes, cost real, valor equivalent a l'API, tokens, memòria cau i latència; anàlisi per model, origen, sessió, usuari i projecte; previsió de despesa i una documentació que explica cada mètrica.",
-      'ia.b2': "La versió pública és de només lectura i està pensada per ensenyar què es pot mesurar. Els usuaris apareixen amb un seudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.",
-      'ia.b3': "Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les seudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.",
-      'mv.title': "Moments Viajes: viatges a mida i un blog amb aire d'àlbum de fotos",
-      'mv.sum': "Publiquem el web de Moments Viajes, una travel planner que dissenya viatges a mida. El web continua en desenvolupament.",
+      'ia.sum': "Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'<a href=\"https://opentelemetry.io/\" target=\"_blank\" rel=\"noopener\">OpenTelemetry</a> i el presenta amb dades seudonimitzades.",
+      'ia.b1': "<strong>Per què mesurar-ho?</strong> El cost dels assistents de programació ja és un tema de pressupost. <a href=\"https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/\" target=\"_blank\" rel=\"noopener\">Uber va esgotar en quatre mesos el pressupost anual d'IA</a> i ha posat un límit de 1.500 dòlars al mes per persona i per eina de programació, ampliable amb permís. Sense dades, és difícil saber on se'n va la despesa.",
+      'ia.b2': "ia-metrics recull la telemetria de Claude Code i la converteix en un panell: resum del període amb consultes, cost real, valor equivalent a l'API, tokens, memòria cau i latència; anàlisi per model, origen, sessió, usuari i projecte; previsió de despesa i una documentació que explica cada mètrica.",
+      'ia.b3': "<strong>Com es compara amb altres opcions?</strong> La base és la <a href=\"https://code.claude.com/docs/es/monitoring-usage\" target=\"_blank\" rel=\"noopener\">telemetria oficial de Claude Code</a>. Si només vols informes ràpids al terminal, <a href=\"https://github.com/ryoppippi/ccusage\" target=\"_blank\" rel=\"noopener\">ccusage</a> els genera a partir dels registres locals, sense muntar res més. Si ja treballes amb Prometheus, hi ha <a href=\"https://grafana.com/grafana/dashboards/25255\" target=\"_blank\" rel=\"noopener\">taulers per a Grafana</a> fets per la comunitat. ia-metrics va per un altre camí: un web estàtic que es pot publicar i ensenyar, amb les dades seudonimitzades.",
+      'ia.b4': "La versió pública mostra <strong>dades reals del meu ús</strong> de Claude Code. És de només lectura i està pensada per ensenyar què es pot mesurar. L'usuari apareix amb un seudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.",
+      'ia.b5': "Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les seudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.",
+      'mv.title': "Moments Viajes: viatges a mida dissenyats per una persona",
+      'mv.sum': "El gran valor de Moments Viajes és que els viatges els dissenya una persona: una travel planner que t'escolta, entén com t'agrada viatjar i prepara una ruta a mida per a tu. Ja en pots visitar el web.",
       'mv.b1': "Moments Viajes prepara una guia personalitzada amb la ruta dia a dia, allotjaments, transports, restaurants i activitats. Les reserves les fa el mateix client, al seu nom, amb les recomanacions de la guia.",
-      'mv.b2': "El web explica el servei pas a pas, respon les preguntes més habituals i té un blog amb entrades de destinacions com Kyoto, Islàndia, la Toscana, Marràqueix, les Lofoten, Lisboa i Bali, presentades com fotos Polaroid. El contingut és en castellà.",
-      'mv.b3': "És un web estàtic fet amb HTML, CSS i JavaScript sense frameworks ni procés de compilació, amb les tipografies allotjades al mateix lloc i sense cookies ni analítica.",
+      'mv.b2': "<strong>El valor del tracte personal.</strong> Avui pots demanar un itinerari a <a href=\"https://chatgpt.com/\" target=\"_blank\" rel=\"noopener\">ChatGPT</a>, <a href=\"https://gemini.google.com/\" target=\"_blank\" rel=\"noopener\">Gemini</a> o <a href=\"https://claude.ai/\" target=\"_blank\" rel=\"noopener\">Claude</a>. A Moments Viajes, en canvi, parles amb algú que fa preguntes, escolta les respostes i decideix amb criteri propi què encaixa amb tu. El sector també defensa aquest valor: al <a href=\"https://www.democrata.es/economia/las-agencias-de-viajes-reivindican-el-trato-humano-frente-al-auge-de-la-inteligencia-artificial/\" target=\"_blank\" rel=\"noopener\">primer congrés nacional d'agències de viatges</a>, la IA es va presentar com a eina de suport i no com a substitut, i el tracte personal com a diferència.",
+      'mv.b3': "El web explica el servei pas a pas, respon les preguntes més habituals i té un blog amb entrades de destinacions com <a href=\"https://kyoto.travel/en/\" target=\"_blank\" rel=\"noopener\">Kyoto</a>, <a href=\"https://www.visiticeland.com/\" target=\"_blank\" rel=\"noopener\">Islàndia</a>, la <a href=\"https://www.visittuscany.com/en/\" target=\"_blank\" rel=\"noopener\">Toscana</a>, Marràqueix, les Lofoten, <a href=\"https://www.visitlisboa.com/en\" target=\"_blank\" rel=\"noopener\">Lisboa</a> i Bali. El contingut és en castellà.",
+      'mv.b4': "És un web estàtic fet amb HTML, CSS i JavaScript sense frameworks ni procés de compilació, amb les tipografies allotjades al mateix lloc i sense cookies ni analítica.",
       'hello.title': "Obrim gohan.cat",
       'hello.sum': "Comença gohan.cat, el lloc on reuneixo els jocs i aplicacions web que desenvolupo. Cada projecte té la seva pròpia web, i aquí en publicaré l'estat i les novetats de cada llançament.",
       'about.title': 'Sobre',
@@ -1293,15 +1303,18 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'vc.b2': "El objetivo es que el cliente pueda consultar precios y enviar una solicitud de reserva en pocos minutos. Un calendario distingue temporada alta, media y baja, con un precio por día para cada una; el formulario de reserva calcula el total según las fechas elegidas, exige un mínimo de cuatro días y recoge datos de viajeros, conductor, mascota y sillitas infantiles. Todo el contenido está en castellano e inglés.",
       'vc.b3': "Se ha desarrollado con React 18, TypeScript y Vite, con Tailwind CSS y componentes shadcn/ui (Radix), React Router, react-day-picker y date-fns para los calendarios, y react-helmet-async para el SEO con datos estructurados. Las solicitudes se envían a MailerLite, con hCaptcha, y hay un banner de consentimiento de cookies. El proyecto nació con Lovable.",
       'ia.title': "ia-metrics: cuánto y cómo se usa Claude Code, en un panel",
-      'ia.sum': "Ya se puede consultar el panel público de ia-metrics, que mide el uso de Claude Code a partir de OpenTelemetry y lo presenta con datos seudonimizados.",
-      'ia.b1': "ia-metrics recoge la telemetría de Claude Code y la convierte en un panel: resumen del periodo con consultas, coste real, valor equivalente en la API, tokens, caché y latencia; análisis por modelo, origen, sesión, usuario y proyecto; previsión de gasto y una documentación que explica cada métrica.",
-      'ia.b2': "La versión pública es de solo lectura y está pensada para enseñar qué se puede medir. Los usuarios aparecen con un seudónimo, los proyectos con nombres ficticios y los prompts reales no se publican: la sección experimental de Prompts usa ejemplos inventados. La interfaz está en castellano.",
-      'ia.b3': "Un colector de OpenTelemetry guarda los datos en local, un exportador en Python los seudonimiza y los valida antes de publicarlos, y el panel es una web estática hecha con HTML, CSS y módulos JavaScript, publicada en GitHub Pages.",
-      'mv.title': "Moments Viajes: viajes a medida y un blog con aire de álbum de fotos",
-      'mv.sum': "Publicamos la web de Moments Viajes, una travel planner que diseña viajes a medida. La web sigue en desarrollo.",
+      'ia.sum': "Ya se puede consultar el panel público de ia-metrics, que mide el uso de Claude Code a partir de <a href=\"https://opentelemetry.io/\" target=\"_blank\" rel=\"noopener\">OpenTelemetry</a> y lo presenta con datos seudonimizados.",
+      'ia.b1': "<strong>¿Por qué medirlo?</strong> El coste de los asistentes de programación ya es un tema de presupuesto. <a href=\"https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/\" target=\"_blank\" rel=\"noopener\">Uber agotó en cuatro meses el presupuesto anual de IA</a> y ha puesto un límite de 1.500 dólares al mes por persona y por herramienta de programación, ampliable con permiso. Sin datos, es difícil saber en qué se va el gasto.",
+      'ia.b2': "ia-metrics recoge la telemetría de Claude Code y la convierte en un panel: resumen del periodo con consultas, coste real, valor equivalente en la API, tokens, caché y latencia; análisis por modelo, origen, sesión, usuario y proyecto; previsión de gasto y una documentación que explica cada métrica.",
+      'ia.b3': "<strong>¿Cómo se compara con otras opciones?</strong> La base es la <a href=\"https://code.claude.com/docs/es/monitoring-usage\" target=\"_blank\" rel=\"noopener\">telemetría oficial de Claude Code</a>. Si solo quieres informes rápidos en el terminal, <a href=\"https://github.com/ryoppippi/ccusage\" target=\"_blank\" rel=\"noopener\">ccusage</a> los genera a partir de los registros locales, sin montar nada más. Si ya trabajas con Prometheus, hay <a href=\"https://grafana.com/grafana/dashboards/25255\" target=\"_blank\" rel=\"noopener\">paneles para Grafana</a> hechos por la comunidad. ia-metrics va por otro camino: una web estática que se puede publicar y enseñar, con los datos seudonimizados.",
+      'ia.b4': "La versión pública muestra <strong>datos reales de mi uso</strong> de Claude Code. Es de solo lectura y está pensada para enseñar qué se puede medir. El usuario aparece con un seudónimo, los proyectos con nombres ficticios y los prompts reales no se publican: la sección experimental de Prompts usa ejemplos inventados. La interfaz está en castellano.",
+      'ia.b5': "Un colector de OpenTelemetry guarda los datos en local, un exportador en Python los seudonimiza y los valida antes de publicarlos, y el panel es una web estática hecha con HTML, CSS y módulos JavaScript, publicada en GitHub Pages.",
+      'mv.title': "Moments Viajes: viajes a medida diseñados por una persona",
+      'mv.sum': "El gran valor de Moments Viajes es que los viajes los diseña una persona: una travel planner que te escucha, entiende cómo te gusta viajar y prepara una ruta a medida para ti. Ya puedes visitar su web.",
       'mv.b1': "Moments Viajes prepara una guía personalizada con la ruta día a día, alojamientos, transportes, restaurantes y actividades. Las reservas las hace el propio cliente, a su nombre, con las recomendaciones de la guía.",
-      'mv.b2': "La web explica el servicio paso a paso, responde las preguntas más habituales y tiene un blog con entradas de destinos como Kioto, Islandia, la Toscana, Marrakech, las Lofoten, Lisboa y Bali, presentadas como fotos Polaroid. El contenido está en castellano.",
-      'mv.b3': "Es una web estática hecha con HTML, CSS y JavaScript sin frameworks ni proceso de compilación, con las tipografías alojadas en el propio sitio y sin cookies ni analítica.",
+      'mv.b2': "<strong>El valor del trato personal.</strong> Hoy puedes pedir un itinerario a <a href=\"https://chatgpt.com/\" target=\"_blank\" rel=\"noopener\">ChatGPT</a>, <a href=\"https://gemini.google.com/\" target=\"_blank\" rel=\"noopener\">Gemini</a> o <a href=\"https://claude.ai/\" target=\"_blank\" rel=\"noopener\">Claude</a>. En Moments Viajes, en cambio, hablas con alguien que hace preguntas, escucha las respuestas y decide con criterio propio qué encaja contigo. El sector también defiende este valor: en el <a href=\"https://www.democrata.es/economia/las-agencias-de-viajes-reivindican-el-trato-humano-frente-al-auge-de-la-inteligencia-artificial/\" target=\"_blank\" rel=\"noopener\">primer congreso nacional de agencias de viajes</a>, la IA se presentó como herramienta de apoyo y no como sustituto, y el trato personal como diferencia.",
+      'mv.b3': "La web explica el servicio paso a paso, responde las preguntas más habituales y tiene un blog con entradas de destinos como <a href=\"https://kyoto.travel/en/\" target=\"_blank\" rel=\"noopener\">Kioto</a>, <a href=\"https://www.visiticeland.com/\" target=\"_blank\" rel=\"noopener\">Islandia</a>, la <a href=\"https://www.visittuscany.com/en/\" target=\"_blank\" rel=\"noopener\">Toscana</a>, Marrakech, las Lofoten, <a href=\"https://www.visitlisboa.com/en\" target=\"_blank\" rel=\"noopener\">Lisboa</a> y Bali. El contenido está en castellano.",
+      'mv.b4': "Es una web estática hecha con HTML, CSS y JavaScript sin frameworks ni proceso de compilación, con las tipografías alojadas en el propio sitio y sin cookies ni analítica.",
       'hello.title': "Abrimos gohan.cat",
       'hello.sum': "Arranca gohan.cat, el lugar donde reúno los juegos y aplicaciones web que desarrollo. Cada proyecto tiene su propia web, y aquí publicaré su estado y las novedades de cada lanzamiento.",
       'about.title': 'Sobre mí',
