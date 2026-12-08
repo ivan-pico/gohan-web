@@ -470,7 +470,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       "@id": "https://gohan.cat/#projecte-ia-metrics",
       "name": "ia-metrics",
       "url": "https://ia-metrics.gohan.cat/",
-      "description": "Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades seudonimitzades.",
+      "description": "Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades pseudonimitzades.",
       "image": "https://gohan.cat/img/projectes/ia-metrics.webp",
       "author": {
        "@id": "https://gohan.cat/#ivan-pico"
@@ -535,7 +535,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "isPartOf": {
     "@id": "https://gohan.cat/#webpage"
    },
-   "description": "Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'OpenTelemetry i el presenta amb dades seudonimitzades.",
+   "description": "Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'OpenTelemetry i el presenta amb dades pseudonimitzades.",
    "about": {
     "@id": "https://gohan.cat/#projecte-ia-metrics"
    }
@@ -946,7 +946,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
               <span class="tag app" data-i18n="tag.app">Aplicació</span>
             </div>
             <h3>ia-metrics <small lang="ja">計測</small></h3>
-            <p data-i18n="ia.card">Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades seudonimitzades.</p>
+            <p data-i18n="ia.card">Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades pseudonimitzades.</p>
             <p class="domain">ia-metrics.gohan.cat</p>
             <div class="card-actions">
               <a class="card-open" href="https://ia-metrics.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.open">Obre l'app</span><span class="sr-only">: ia-metrics<span data-i18n="newtab"> (s'obre en una pestanya nova)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
@@ -991,15 +991,15 @@ section{scroll-margin-top:var(--header-offset,80px)}
           </div>
           <div class="post-body">
             <h3 id="nt-ia" data-i18n="ia.title">ia-metrics: quant i com es fa servir Claude Code, en un panell</h3>
-            <p data-i18n="ia.sum">Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'<a href="https://opentelemetry.io/" target="_blank" rel="noopener">OpenTelemetry</a> i el presenta amb dades seudonimitzades.</p>
+            <p data-i18n="ia.sum">Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'<a href="https://opentelemetry.io/" target="_blank" rel="noopener">OpenTelemetry</a> i el presenta amb dades pseudonimitzades.</p>
             <details class="post-more">
               <summary aria-describedby="nt-ia"><span class="when-closed" data-i18n="more">Llegeix més</span><span class="when-open" data-i18n="less">Amaga el text</span> <svg aria-hidden="true"><use href="#chev"/></svg></summary>
               <div class="post-full">
                 <p data-i18n="ia.b1"><strong>Per què mesurar-ho?</strong> El cost dels assistents de programació ja és un tema de pressupost. <a href="https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/" target="_blank" rel="noopener">Uber va esgotar en quatre mesos el pressupost anual d'IA</a> i ha posat un límit de 1.500 dòlars al mes per persona i per eina de programació, ampliable amb permís. Sense dades, és difícil saber on se'n va la despesa.</p>
                 <p data-i18n="ia.b2">ia-metrics recull la telemetria de Claude Code i la converteix en un panell: resum del període amb consultes, cost real, valor equivalent a l'API, tokens, memòria cau i latència; anàlisi per model, origen, sessió, usuari i projecte; previsió de despesa i una documentació que explica cada mètrica.</p>
-                <p data-i18n="ia.b3"><strong>Com es compara amb altres opcions?</strong> La base és la <a href="https://code.claude.com/docs/es/monitoring-usage" target="_blank" rel="noopener">telemetria oficial de Claude Code</a>. Si només vols informes ràpids al terminal, <a href="https://github.com/ryoppippi/ccusage" target="_blank" rel="noopener">ccusage</a> els genera a partir dels registres locals, sense muntar res més. Si ja treballes amb Prometheus, hi ha <a href="https://grafana.com/grafana/dashboards/25255" target="_blank" rel="noopener">taulers per a Grafana</a> fets per la comunitat. ia-metrics va per un altre camí: un web estàtic que es pot publicar i ensenyar, amb les dades seudonimitzades.</p>
-                <p data-i18n="ia.b4">La versió pública mostra <strong>dades reals del meu ús</strong> de Claude Code. És de només lectura i està pensada per ensenyar què es pot mesurar. L'usuari apareix amb un seudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.</p>
-                <p data-i18n="ia.b5">Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les seudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.</p>
+                <p data-i18n="ia.b3"><strong>Com es compara amb altres opcions?</strong> La base és la <a href="https://code.claude.com/docs/es/monitoring-usage" target="_blank" rel="noopener">telemetria oficial de Claude Code</a>. Si només vols informes ràpids al terminal, <a href="https://github.com/ryoppippi/ccusage" target="_blank" rel="noopener">ccusage</a> els genera a partir dels registres locals, sense muntar res més. Si ja treballes amb Prometheus, hi ha <a href="https://grafana.com/grafana/dashboards/25255" target="_blank" rel="noopener">taulers per a Grafana</a> fets per la comunitat. ia-metrics va per un altre camí: un web estàtic que es pot publicar i ensenyar, amb les dades pseudonimitzades.</p>
+                <p data-i18n="ia.b4">La versió pública mostra <strong>dades reals del meu ús</strong> de Claude Code. És de només lectura i està pensada per ensenyar què es pot mesurar. L'usuari apareix amb un pseudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.</p>
+                <p data-i18n="ia.b5">Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les pseudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.</p>
                 <a class="btn btn-ghost" href="https://ia-metrics.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.open">Obre l'app</span><span class="sr-only">: ia-metrics<span data-i18n="newtab"> (s'obre en una pestanya nova)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
               </div>
             </details>
@@ -1183,7 +1183,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'ow.card': "Joc cooperatiu frenètic per a 1 o 2 jugadors en una oficina de programadors: programa, compila, testeja i desplega features abans que caduqui el tiquet o cremi el servidor. Ara també al mòbil.",
       'cl.card': "Llibreta d'economia domèstica per apuntar ingressos i despeses, veure'n el resum per categories i automatitzar pagaments periòdics, amb les dades xifrades només al teu dispositiu.",
       'vc.card': "Web de lloguer d'una furgoneta camper des de Barcelona, amb tarifes per temporada, destinacions europees suggerides i un formulari de reserva que calcula el preu segons les dates.",
-      'ia.card': "Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades seudonimitzades.",
+      'ia.card': "Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades pseudonimitzades.",
       'mv.card': "Web d'una travel planner que dissenya viatges a mida: com funciona el servei, preguntes freqüents i un blog de destinacions. El client fa les seves pròpies reserves.",
       'shot.ow': "Captura de la pantalla de títol d'Overworking",
       'shot.cl': "Captura de la pantalla d'inici de Cost-Ledger",
@@ -1211,12 +1211,12 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'vc.b2': "L'objectiu és que el client pugui consultar preus i enviar una sol·licitud de reserva en pocs minuts. Un calendari distingeix temporada alta, mitjana i baixa, amb un preu per dia per a cadascuna; el formulari de reserva calcula el total segons les dates triades, exigeix un mínim de quatre dies i recull dades de viatgers, conductor, mascota i cadiretes infantils. Tot el contingut està en castellà i anglès.",
       'vc.b3': "S'ha desenvolupat amb React 18, TypeScript i Vite, amb Tailwind CSS i components shadcn/ui (Radix), React Router, react-day-picker i date-fns per als calendaris, i react-helmet-async per al SEO amb dades estructurades. Les sol·licituds s'envien a MailerLite, amb hCaptcha, i hi ha un bàner de consentiment de cookies. El projecte va néixer amb Lovable.",
       'ia.title': "ia-metrics: quant i com es fa servir Claude Code, en un panell",
-      'ia.sum': "Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'<a href=\"https://opentelemetry.io/\" target=\"_blank\" rel=\"noopener\">OpenTelemetry</a> i el presenta amb dades seudonimitzades.",
+      'ia.sum': "Ja es pot consultar el panell públic d'ia-metrics, que mesura l'ús de Claude Code a partir d'<a href=\"https://opentelemetry.io/\" target=\"_blank\" rel=\"noopener\">OpenTelemetry</a> i el presenta amb dades pseudonimitzades.",
       'ia.b1': "<strong>Per què mesurar-ho?</strong> El cost dels assistents de programació ja és un tema de pressupost. <a href=\"https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/\" target=\"_blank\" rel=\"noopener\">Uber va esgotar en quatre mesos el pressupost anual d'IA</a> i ha posat un límit de 1.500 dòlars al mes per persona i per eina de programació, ampliable amb permís. Sense dades, és difícil saber on se'n va la despesa.",
       'ia.b2': "ia-metrics recull la telemetria de Claude Code i la converteix en un panell: resum del període amb consultes, cost real, valor equivalent a l'API, tokens, memòria cau i latència; anàlisi per model, origen, sessió, usuari i projecte; previsió de despesa i una documentació que explica cada mètrica.",
-      'ia.b3': "<strong>Com es compara amb altres opcions?</strong> La base és la <a href=\"https://code.claude.com/docs/es/monitoring-usage\" target=\"_blank\" rel=\"noopener\">telemetria oficial de Claude Code</a>. Si només vols informes ràpids al terminal, <a href=\"https://github.com/ryoppippi/ccusage\" target=\"_blank\" rel=\"noopener\">ccusage</a> els genera a partir dels registres locals, sense muntar res més. Si ja treballes amb Prometheus, hi ha <a href=\"https://grafana.com/grafana/dashboards/25255\" target=\"_blank\" rel=\"noopener\">taulers per a Grafana</a> fets per la comunitat. ia-metrics va per un altre camí: un web estàtic que es pot publicar i ensenyar, amb les dades seudonimitzades.",
-      'ia.b4': "La versió pública mostra <strong>dades reals del meu ús</strong> de Claude Code. És de només lectura i està pensada per ensenyar què es pot mesurar. L'usuari apareix amb un seudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.",
-      'ia.b5': "Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les seudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.",
+      'ia.b3': "<strong>Com es compara amb altres opcions?</strong> La base és la <a href=\"https://code.claude.com/docs/es/monitoring-usage\" target=\"_blank\" rel=\"noopener\">telemetria oficial de Claude Code</a>. Si només vols informes ràpids al terminal, <a href=\"https://github.com/ryoppippi/ccusage\" target=\"_blank\" rel=\"noopener\">ccusage</a> els genera a partir dels registres locals, sense muntar res més. Si ja treballes amb Prometheus, hi ha <a href=\"https://grafana.com/grafana/dashboards/25255\" target=\"_blank\" rel=\"noopener\">taulers per a Grafana</a> fets per la comunitat. ia-metrics va per un altre camí: un web estàtic que es pot publicar i ensenyar, amb les dades pseudonimitzades.",
+      'ia.b4': "La versió pública mostra <strong>dades reals del meu ús</strong> de Claude Code. És de només lectura i està pensada per ensenyar què es pot mesurar. L'usuari apareix amb un pseudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.",
+      'ia.b5': "Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les pseudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.",
       'mv.title': "Moments Viajes: viatges a mida dissenyats per una persona",
       'mv.sum': "El gran valor de Moments Viajes és que els viatges els dissenya una persona: una travel planner que t'escolta, entén com t'agrada viatjar i prepara una ruta a mida per a tu. Ja en pots visitar el web.",
       'mv.b1': "Moments Viajes prepara una guia personalitzada amb la ruta dia a dia, allotjaments, transports, restaurants i activitats. Les reserves les fa el mateix client, al seu nom, amb les recomanacions de la guia.",
