@@ -370,13 +370,13 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "mainEntity": {
     "@id": "https://gohan.cat/es/#projectes"
    },
-   "dateModified": "2026-12-08T12:00:00+01:00"
+   "dateModified": "2026-12-10T12:00:00+01:00"
   },
   {
    "@type": "ItemList",
    "@id": "https://gohan.cat/es/#projectes",
    "name": "Proyectos",
-   "numberOfItems": 5,
+   "numberOfItems": 6,
    "itemListElement": [
     {
      "@type": "ListItem",
@@ -512,8 +512,53 @@ section{scroll-margin-top:var(--header-offset,80px)}
        "es"
       ]
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "WebApplication",
+      "@id": "https://gohan.cat/es/#projecte-estat-servidor",
+      "name": "Estat del servidor",
+      "description": "Panel interno de monitorización que vigila las aplicaciones y las webs de un servidor propio: estado global de un vistazo, gráficas de 7 días y avisos al móvil. Ligero y sencillo, sin nada residente en memoria.",
+      "image": "https://gohan.cat/img/projectes/estat-servidor.webp",
+      "author": {
+       "@id": "https://gohan.cat/#ivan-pico"
+      },
+      "creator": {
+       "@id": "https://gohan.cat/#ivan-pico"
+      },
+      "applicationCategory": "WebApplication",
+      "operatingSystem": "Web"
+     }
     }
    ]
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://gohan.cat/es/#noticia-estat-servidor",
+   "url": "https://gohan.cat/es/#noticia-estat-servidor",
+   "headline": "Estado del servidor: un panel ligero para vigilar un servidor pequeño",
+   "datePublished": "2026-12-10T12:00:00+01:00",
+   "dateModified": "2026-12-10T12:00:00+01:00",
+   "inLanguage": "es",
+   "author": {
+    "@id": "https://gohan.cat/#ivan-pico"
+   },
+   "publisher": {
+    "@id": "https://gohan.cat/#ivan-pico"
+   },
+   "image": "https://gohan.cat/img/projectes/estat-servidor.webp",
+   "mainEntityOfPage": {
+    "@id": "https://gohan.cat/es/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://gohan.cat/es/#webpage"
+   },
+   "description": "Ya funciona Estado del servidor, un panel interno que vigila las aplicaciones y las webs de un servidor propio. Es una herramienta interna, sin acceso público, pensada para gastar lo mínimo: un script, unos ficheros JSON y una página estática.",
+   "about": {
+    "@id": "https://gohan.cat/es/#projecte-estat-servidor"
+   }
   },
   {
    "@type": "BlogPosting",
@@ -973,6 +1018,22 @@ section{scroll-margin-top:var(--header-offset,80px)}
             </div>
           </article>
         </li>
+        <li>
+          <article class="card">
+            <div class="card-shot"><img src="../img/projectes/estat-servidor-480.webp" srcset="../img/projectes/estat-servidor-480.webp 480w, ../img/projectes/estat-servidor.webp 1200w" sizes="(min-width:1000px) 150px, (min-width:600px) 140px, 128px" width="480" height="300" loading="lazy" decoding="async" alt="Captura del panel Estado del servidor con datos de demostración" data-i18n-attr="alt:shot.st"></div>
+            <div class="card-top">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><rect x="5" y="8" width="30" height="24" rx="4" fill="#fff" stroke="#3A332D" stroke-width="2.2"/><path d="M9 21h6l3-7 4 12 3-5h6" fill="none" stroke="#4F6B4C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 36h10" stroke="#3A332D" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </div>
+              <span class="tag app" data-i18n="tag.internal">Herramienta interna</span>
+            </div>
+            <h3>Estat del servidor <small lang="ja">状態</small></h3>
+            <p data-i18n="st.card">Panel interno de monitorización que vigila las aplicaciones y las webs de un servidor propio: estado global de un vistazo, gráficas de 7 días y avisos al móvil. Ligero y sencillo, sin nada residente en memoria.</p>
+            <div class="card-actions">
+              <a class="card-news" href="#noticia-estat-servidor"><span data-i18n="card.news">Leer la noticia</span><span class="sr-only">: Estat del servidor</span></a>
+            </div>
+          </article>
+        </li>
       </ul>
     </div>
   </section>
@@ -985,6 +1046,25 @@ section{scroll-margin-top:var(--header-offset,80px)}
         <p data-i18n="news.intro">Lanzamientos y novedades de cada proyecto.</p>
       </div>
       <div class="posts">
+        <article class="post" id="noticia-estat-servidor" aria-labelledby="nt-st">
+          <div class="post-meta">
+            <time datetime="2026-12-10" data-i18n-date>10 de diciembre de 2026</time>
+            <span class="post-project">Estat del servidor</span>
+          </div>
+          <div class="post-body">
+            <h3 id="nt-st" data-i18n="st.title">Estado del servidor: un panel ligero para vigilar un servidor pequeño</h3>
+            <p data-i18n="st.sum">Ya funciona Estado del servidor, un panel interno que vigila las aplicaciones y las webs de un servidor propio. Es una herramienta interna, sin acceso público, pensada para gastar lo mínimo: un script, unos ficheros JSON y una página estática.</p>
+            <details class="post-more">
+              <summary aria-describedby="nt-st"><span class="when-closed" data-i18n="more">Leer más</span><span class="when-open" data-i18n="less">Ocultar el texto</span> <svg aria-hidden="true"><use href="#chev"/></svg></summary>
+              <div class="post-full">
+                <p data-i18n="st.b1"><strong>¿Por qué tan sencillo?</strong> El servidor es pequeño, con 1 CPU y menos de 1 GB de RAM, así que no cabe nada que se quede residente. Descarté Grafana, Uptime Kuma y Netdata: son herramientas excelentes, pero consumen memoria y, si cae el servidor, cae también el panel que debería avisarte. Aquí solo hay un proceso que se ejecuta unos segundos y se detiene.</p>
+                <p data-i18n="st.b2"><strong>Cómo funciona.</strong> Un script de comprobaciones se ejecuta cada 5 minutos con systemd, mira el estado de todo y guarda el resultado en un JSON, con el histórico de los últimos 7 días. El panel es una página estática, sin dependencias, que solo lee esos ficheros. El servicio tiene restricciones de seguridad (permisos mínimos y sistema de ficheros protegido) y un límite de memoria, de modo que no puede ahogar el servidor que vigila.</p>
+                <p data-i18n="st.b3"><strong>Qué muestra.</strong> El estado global de un vistazo y, por grupos, las aplicaciones, las webs, los servicios del sistema, los certificados, las copias de seguridad y los recursos (RAM, swap, disco y carga), estos últimos con gráficas de 7 días. También la disponibilidad de los últimos 7 días y las incidencias recientes. Si algo cae, envía un aviso al móvil, y otro cuando se recupera, sin repetirlo. Y si los datos son demasiado antiguos, lo indica, porque un panel que no se actualiza no sirve para fiarse de él.</p>
+                <p data-i18n="st.b4">El acceso es de solo lectura, protegido con contraseña y HTTPS, y se ve bien en el móvil y en modo oscuro. Por eso no hay botón para abrirlo: es de uso interno, y la captura es del modo de demostración con datos ficticios. Ha sido desarrollado con la asistencia de la IA (Claude).</p>
+              </div>
+            </details>
+          </div>
+        </article>
         <article class="post" id="noticia-ia-metrics" data-modified="2026-12-08" aria-labelledby="nt-ia">
           <div class="post-meta">
             <time datetime="2026-12-08" data-i18n-date>8 de diciembre de 2026</time>
@@ -1177,6 +1257,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'tag.game': "Joc",
       'tag.app': "Aplicació",
       'tag.web': "Web",
+      'tag.internal': "Eina interna",
       'card.open': "Obre l'app",
       'card.openweb': "Obre la web",
       'card.news': "Llegeix la notícia",
@@ -1185,11 +1266,13 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'cl.card': "Llibreta d'economia domèstica per apuntar ingressos i despeses, veure'n el resum per categories i automatitzar pagaments periòdics, amb les dades xifrades només al teu dispositiu.",
       'vc.card': "Web de lloguer d'una furgoneta camper des de Barcelona, amb tarifes per temporada, destinacions europees suggerides i un formulari de reserva que calcula el preu segons les dates.",
       'ia.card': "Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades pseudonimitzades.",
+      'st.card': "Panell intern de monitorització que vigila les aplicacions i els webs d'un servidor propi: estat global d'un cop d'ull, gràfiques de 7 dies i avisos al mòbil. Lleuger i senzill, sense res residu en memòria.",
       'mv.card': "Web d'una travel planner que dissenya viatges a mida: com funciona el servei, preguntes freqüents i un blog de destinacions. El client fa les seves pròpies reserves.",
       'shot.ow': "Captura de la pantalla de títol d'Overworking",
       'shot.cl': "Captura de la pantalla d'inici de Cost-Ledger",
       'shot.vc': "Captura de la portada de Viajar con Camper",
       'shot.ia': "Captura del resum del panell d'ia-metrics",
+      'shot.st': "Captura del panell Estat del servidor amb dades de demostració",
       'shot.mv': "Captura de la portada de Moments Viajes",
       'news.title': 'Notícies',
       'news.intro': "Llançaments i novetats de cada projecte.",
@@ -1218,6 +1301,12 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'ia.b3': "<strong>Com es compara amb altres opcions?</strong> La base és la <a href=\"https://code.claude.com/docs/es/monitoring-usage\" target=\"_blank\" rel=\"noopener\">telemetria oficial de Claude Code</a>. Si només vols informes ràpids al terminal, <a href=\"https://github.com/ryoppippi/ccusage\" target=\"_blank\" rel=\"noopener\">ccusage</a> els genera a partir dels registres locals, sense muntar res més. Si ja treballes amb Prometheus, hi ha <a href=\"https://grafana.com/grafana/dashboards/25255\" target=\"_blank\" rel=\"noopener\">taulers per a Grafana</a> fets per la comunitat. ia-metrics va per un altre camí: un web estàtic que es pot publicar i ensenyar, amb les dades pseudonimitzades.",
       'ia.b4': "La versió pública mostra <strong>dades reals del meu ús</strong> de Claude Code. És de només lectura i està pensada per ensenyar què es pot mesurar. L'usuari apareix amb un pseudònim, els projectes amb noms ficticis i els prompts reals no es publiquen: la secció experimental de Prompts fa servir exemples inventats. La interfície és en castellà.",
       'ia.b5': "Un col·lector d'OpenTelemetry desa les dades en local, un exportador en Python les pseudonimitza i les valida abans de publicar-les, i el panell és un web estàtic fet amb HTML, CSS i mòduls JavaScript, publicat a GitHub Pages.",
+      'st.title': "Estat del servidor: un panell lleuger per vigilar un servidor petit",
+      'st.sum': "Ja funciona Estat del servidor, un panell intern que vigila les aplicacions i els webs d'un servidor propi. És una eina interna, sense accés públic, pensada per gastar el mínim possible: un script, uns fitxers JSON i una pàgina estàtica.",
+      'st.b1': "<strong>Per què tan senzill?</strong> El servidor és petit, amb 1 CPU i menys d'1 GB de RAM, així que no hi cap res que s'hi quedi residint. Vaig descartar Grafana, Uptime Kuma i Netdata: són eines excel·lents, però consumeixen memòria i, si cau el servidor, cau també el panell que t'hauria d'avisar. Aquí només hi ha un procés que s'executa uns segons i s'atura.",
+      'st.b2': "<strong>Com funciona.</strong> Un script de comprovacions s'executa cada 5 minuts amb systemd, mira l'estat de tot i desa el resultat en un JSON, amb l'històric dels últims 7 dies. El panell és una pàgina estàtica, sense dependències, que només llegeix aquests fitxers. El servei té restriccions de seguretat (permisos mínims i sistema de fitxers protegit) i un límit de memòria, de manera que no pot ofegar el servidor que vigila.",
+      'st.b3': "<strong>Què mostra.</strong> L'estat global d'un cop d'ull i, per grups, les aplicacions, els webs, els serveis del sistema, els certificats, les còpies de seguretat i els recursos (RAM, swap, disc i càrrega), aquests últims amb gràfiques de 7 dies. També la disponibilitat dels últims 7 dies i les incidències recents. Si alguna cosa cau, envia un avís al mòbil, i un altre quan es recupera, sense repetir-lo. I si les dades són massa antigues, ho indica, perquè un panell que no s'actualitza no es pot fer servir per fiar-se'n.",
+      'st.b4': "L'accés és només de lectura, protegit amb contrasenya i HTTPS, i es veu bé al mòbil i en mode fosc. Per això no hi ha botó per obrir-lo: és d'ús intern, i la captura és del mode de demostració amb dades ficticis. Ha estat desenvolupat amb l'assistència de la IA (Claude).",
       'mv.title': "Moments Viajes: viatges a mida dissenyats per una persona",
       'mv.sum': "El gran valor de Moments Viajes és que els viatges els dissenya una persona: una travel planner que t'escolta, entén com t'agrada viatjar i prepara una ruta a mida per a tu. Ja en pots visitar el web.",
       'mv.b1': "Moments Viajes prepara una guia personalitzada amb la ruta dia a dia, allotjaments, transports, restaurants i activitats. Les reserves les fa el mateix client, al seu nom, amb les recomanacions de la guia.",
@@ -1269,6 +1358,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'tag.game': "Juego",
       'tag.app': "Aplicación",
       'tag.web': "Web",
+      'tag.internal': "Herramienta interna",
       'card.open': "Abrir la app",
       'card.openweb': "Abre la web",
       'card.news': "Leer la noticia",
@@ -1277,11 +1367,13 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'cl.card': "Libreta de economía doméstica para apuntar ingresos y gastos, ver su resumen por categorías y automatizar pagos periódicos, con los datos cifrados solo en tu dispositivo.",
       'vc.card': "Web de alquiler de una furgoneta camper desde Barcelona, con tarifas por temporada, destinos europeos sugeridos y un formulario de reserva que calcula el precio según las fechas.",
       'ia.card': "Panel web para ver cómo se usa Claude Code: consultas, coste, tokens, caché, latencia y previsión de gasto. La versión pública muestra datos seudonimizados.",
+      'st.card': "Panel interno de monitorización que vigila las aplicaciones y las webs de un servidor propio: estado global de un vistazo, gráficas de 7 días y avisos al móvil. Ligero y sencillo, sin nada residente en memoria.",
       'mv.card': "Web de una travel planner que diseña viajes a medida: cómo funciona el servicio, preguntas frecuentes y un blog de destinos. El cliente hace sus propias reservas.",
       'shot.ow': "Captura de la pantalla de título de Overworking",
       'shot.cl': "Captura de la pantalla de inicio de Cost-Ledger",
       'shot.vc': "Captura de la portada de Viajar con Camper",
       'shot.ia': "Captura del resumen del panel de ia-metrics",
+      'shot.st': "Captura del panel Estado del servidor con datos de demostración",
       'shot.mv': "Captura de la portada de Moments Viajes",
       'news.title': 'Noticias',
       'news.intro': "Lanzamientos y novedades de cada proyecto.",
@@ -1310,6 +1402,12 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'ia.b3': "<strong>¿Cómo se compara con otras opciones?</strong> La base es la <a href=\"https://code.claude.com/docs/es/monitoring-usage\" target=\"_blank\" rel=\"noopener\">telemetría oficial de Claude Code</a>. Si solo quieres informes rápidos en el terminal, <a href=\"https://github.com/ryoppippi/ccusage\" target=\"_blank\" rel=\"noopener\">ccusage</a> los genera a partir de los registros locales, sin montar nada más. Si ya trabajas con Prometheus, hay <a href=\"https://grafana.com/grafana/dashboards/25255\" target=\"_blank\" rel=\"noopener\">paneles para Grafana</a> hechos por la comunidad. ia-metrics va por otro camino: una web estática que se puede publicar y enseñar, con los datos seudonimizados.",
       'ia.b4': "La versión pública muestra <strong>datos reales de mi uso</strong> de Claude Code. Es de solo lectura y está pensada para enseñar qué se puede medir. El usuario aparece con un seudónimo, los proyectos con nombres ficticios y los prompts reales no se publican: la sección experimental de Prompts usa ejemplos inventados. La interfaz está en castellano.",
       'ia.b5': "Un colector de OpenTelemetry guarda los datos en local, un exportador en Python los seudonimiza y los valida antes de publicarlos, y el panel es una web estática hecha con HTML, CSS y módulos JavaScript, publicada en GitHub Pages.",
+      'st.title': "Estado del servidor: un panel ligero para vigilar un servidor pequeño",
+      'st.sum': "Ya funciona Estado del servidor, un panel interno que vigila las aplicaciones y las webs de un servidor propio. Es una herramienta interna, sin acceso público, pensada para gastar lo mínimo: un script, unos ficheros JSON y una página estática.",
+      'st.b1': "<strong>¿Por qué tan sencillo?</strong> El servidor es pequeño, con 1 CPU y menos de 1 GB de RAM, así que no cabe nada que se quede residente. Descarté Grafana, Uptime Kuma y Netdata: son herramientas excelentes, pero consumen memoria y, si cae el servidor, cae también el panel que debería avisarte. Aquí solo hay un proceso que se ejecuta unos segundos y se detiene.",
+      'st.b2': "<strong>Cómo funciona.</strong> Un script de comprobaciones se ejecuta cada 5 minutos con systemd, mira el estado de todo y guarda el resultado en un JSON, con el histórico de los últimos 7 días. El panel es una página estática, sin dependencias, que solo lee esos ficheros. El servicio tiene restricciones de seguridad (permisos mínimos y sistema de ficheros protegido) y un límite de memoria, de modo que no puede ahogar el servidor que vigila.",
+      'st.b3': "<strong>Qué muestra.</strong> El estado global de un vistazo y, por grupos, las aplicaciones, las webs, los servicios del sistema, los certificados, las copias de seguridad y los recursos (RAM, swap, disco y carga), estos últimos con gráficas de 7 días. También la disponibilidad de los últimos 7 días y las incidencias recientes. Si algo cae, envía un aviso al móvil, y otro cuando se recupera, sin repetirlo. Y si los datos son demasiado antiguos, lo indica, porque un panel que no se actualiza no sirve para fiarse de él.",
+      'st.b4': "El acceso es de solo lectura, protegido con contraseña y HTTPS, y se ve bien en el móvil y en modo oscuro. Por eso no hay botón para abrirlo: es de uso interno, y la captura es del modo de demostración con datos ficticios. Ha sido desarrollado con la asistencia de la IA (Claude).",
       'mv.title': "Moments Viajes: viajes a medida diseñados por una persona",
       'mv.sum': "El gran valor de Moments Viajes es que los viajes los diseña una persona: una travel planner que te escucha, entiende cómo te gusta viajar y prepara una ruta a medida para ti. Ya puedes visitar su web.",
       'mv.b1': "Moments Viajes prepara una guía personalizada con la ruta día a día, alojamientos, transportes, restaurantes y actividades. Las reservas las hace el propio cliente, a su nombre, con las recomendaciones de la guía.",
