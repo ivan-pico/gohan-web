@@ -132,6 +132,20 @@ function rebaseUrls(markup) {
     }).join(', ') + '"');
 }
 
+// ---------- Ordre de les targetes ----------
+// <li data-ordre="N"> fixa la posició (1 = primera). Les que no en tenen van al final,
+// en l'ordre en què estan escrites.
+function sortCards(html) {
+  const re = /(<ul class="grid">\n)([\s\S]*?)(\n[ \t]*<\/ul>)/;
+  if (!re.test(html)) fail('no s\'ha trobat <ul class="grid"> a index.html');
+  return html.replace(re, (_, open, body, close) => {
+    const items = body.match(/^[ \t]*<li\b[^>]*>\s*<article class="card">[\s\S]*?<\/article>\s*<\/li>/gm) || [];
+    if (items.join('\n') !== body) fail('hi ha contingut inesperat entre les targetes de projecte');
+    const rank = li => Number((li.match(/^\s*<li\b[^>]*\sdata-ordre="(\d+)"/) || [])[1] ?? Infinity);
+    return open + [...items].sort((a, b) => (rank(a) - rank(b)) || 0).join('\n') + close;
+  });
+}
+
 // ---------- Dades estructurades ----------
 function readContent(html) {
   const projects = [];
@@ -282,7 +296,8 @@ const esPath = join(ROOT, 'es', 'index.html');
 const sitemapPath = join(ROOT, 'sitemap.xml');
 const read = p => (existsSync(p) ? readFileSync(p, 'utf8') : '');
 
-const source = read(indexPath);
+const original = read(indexPath);
+const source = sortCards(original);
 const I18N = extractI18N(source);
 const content = readContent(source);
 const es = I18N.es;
@@ -310,7 +325,7 @@ function sitemap(lastmod) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`;
 }
 
-const oldIndex = source, oldEs = read(esPath), oldSitemap = read(sitemapPath);
+const oldIndex = original, oldEs = read(esPath), oldSitemap = read(sitemapPath);
 const changed = normalize(newIndex) !== normalize(oldIndex) || normalize(out) !== normalize(oldEs) || !oldSitemap;
 const finalIndex = changed ? newIndex : oldIndex;
 const finalEs = changed ? out : oldEs;
