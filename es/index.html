@@ -252,6 +252,13 @@ section{scroll-margin-top:var(--header-offset,80px)}
 .post p a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--hanko);text-decoration-thickness:1.5px;text-underline-offset:3px;overflow-wrap:break-word}
 .post p a:hover{color:var(--hanko)}
 .post p a:focus-visible{outline:2px solid var(--hanko);outline-offset:2px;border-radius:3px}
+.shot-zoom{display:block;position:relative;width:min(100%,420px);margin:.6rem 0;border:1px solid var(--pearl-2);border-radius:12px;overflow:hidden;cursor:zoom-in}
+.shot-zoom img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.shot-zoom span{position:absolute;right:.5rem;bottom:.5rem;padding:.25rem .65rem;border-radius:99px;background:rgba(58,51,45,.85);color:#fff;font-size:.82rem;font-weight:700}
+.zoom-dialog{width:min(96vw,1232px);max-width:96vw;max-height:94vh;padding:0;border:0;border-radius:12px;overflow:auto;background:#fff}
+.zoom-dialog::backdrop{background:rgba(30,26,22,.8)}
+.zoom-dialog img{display:block;width:100%;min-width:800px;max-width:none;height:auto;cursor:zoom-out}
+.zoom-dialog button{position:sticky;top:.5rem;left:calc(100% - 6.5rem);display:block;margin:.5rem 0 -3rem;padding:.4rem .9rem;border:0;border-radius:99px;background:rgba(58,51,45,.9);color:#fff;font:inherit;font-weight:700;cursor:pointer}
 .post-more summary{display:inline-flex;align-items:center;gap:.35rem;font-weight:700;font-size:.92rem;color:var(--ink);cursor:pointer;list-style:none;padding:.25rem 0;border-radius:8px}
 .post-more summary::-webkit-details-marker{display:none}
 .post-more summary:hover{color:var(--hanko)}
@@ -1054,6 +1061,10 @@ section{scroll-margin-top:var(--header-offset,80px)}
           <div class="post-body">
             <h3 id="nt-st" data-i18n="st.title">Estado del servidor: un panel ligero para vigilar un servidor pequeño</h3>
             <p data-i18n="st.sum">Ya funciona Estado del servidor, un panel interno que vigila las aplicaciones y las webs de un servidor propio. Es una herramienta interna, sin acceso público, pensada para gastar lo mínimo: un script, unos ficheros JSON y una página estática.</p>
+            <a class="shot-zoom" href="../img/projectes/estat-servidor-panell.webp">
+              <img src="../img/projectes/estat-servidor-panell.webp" width="1200" height="2015" loading="lazy" decoding="async" alt="Captura del panel de estado del servidor con datos de demostración" data-i18n-attr="alt:st.shot">
+              <span data-i18n="zoom.open">Ampliar la captura</span>
+            </a>
             <details class="post-more">
               <summary aria-describedby="nt-st"><span class="when-closed" data-i18n="more">Leer más</span><span class="when-open" data-i18n="less">Ocultar el texto</span> <svg aria-hidden="true"><use href="#chev"/></svg></summary>
               <div class="post-full">
@@ -1211,6 +1222,11 @@ section{scroll-margin-top:var(--header-offset,80px)}
   </section>
 </main>
 
+<dialog class="zoom-dialog" id="zoom" aria-label="Captura ampliada" data-i18n-attr="aria-label:zoom.label">
+  <button type="button" data-i18n="zoom.close">Cerrar</button>
+  <img alt="">
+</dialog>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="paws" aria-hidden="true">
@@ -1278,6 +1294,10 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'news.intro': "Llançaments i novetats de cada projecte.",
       'more': "Llegeix més",
       'less': "Amaga el text",
+      'zoom.open': "Amplia la captura",
+      'zoom.close': "Tanca",
+      'zoom.label': "Captura ampliada",
+      'st.shot': "Captura del panell d'estat del servidor amb dades de demostració",
       'ow.title': "OVERWORKING: el caos d'una oficina de programadors convertit en joc cooperatiu",
       'ow.sum': "Ja es pot jugar a OVERWORKING, un joc cooperatiu a contrarellotge per al navegador on cal servir features als clients abans que s'acabi el temps. Per a 1 o 2 jugadors, amb teclat, comandament o, des de la v1.1.0, pantalla tàctil al mòbil.",
       'ow.b1': "OVERWORKING és un joc cooperatiu d'estil «cuina frenètica» ambientat en una oficina de programadors. Els «plats» són features que demanen els clients: cal agafar l'spec de la impressora, programar-la a l'escriptori, compilar-la al servidor de build, testejar-la, ficar-la en un Pull Request i desplegar-la abans que caduqui el tiquet. Tot plegat mentre els servidors s'encenen per un SEGFAULT, s'escapen bugs, s'acaba el cafè i el mànager pregunta si tens «5 minutets».",
@@ -1379,6 +1399,10 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'news.intro': "Lanzamientos y novedades de cada proyecto.",
       'more': "Leer más",
       'less': "Ocultar el texto",
+      'zoom.open': "Ampliar la captura",
+      'zoom.close': "Cerrar",
+      'zoom.label': "Captura ampliada",
+      'st.shot': "Captura del panel de estado del servidor con datos de demostración",
       'ow.title': "OVERWORKING: el caos de una oficina de programadores convertido en juego cooperativo",
       'ow.sum': "Ya se puede jugar a OVERWORKING, un juego cooperativo a contrarreloj para el navegador en el que hay que servir features a los clientes antes de que se acabe el tiempo. Para 1 o 2 jugadores, con teclado, mando o, desde la v1.1.0, pantalla táctil en el móvil.",
       'ow.b1': "OVERWORKING es un juego cooperativo de estilo «cocina frenética» ambientado en una oficina de programadores. Los «platos» son features que piden los clientes: hay que coger la spec de la impresora, programarla en el escritorio, compilarla en el servidor de build, testearla, meterla en un Pull Request y desplegarla antes de que caduque el ticket. Todo ello mientras los servidores arden por un SEGFAULT, se escapan bugs, se acaba el café y el mánager pregunta si tienes «5 minutitos».",
@@ -1513,6 +1537,24 @@ section{scroll-margin-top:var(--header-offset,80px)}
       if (clicks >= 7) clicks = 0;
     }, 2200);
   });
+})();
+</script>
+<script>
+(function () {
+  var dlg = document.getElementById('zoom');
+  if (!dlg || !dlg.showModal) return;
+  var big = dlg.querySelector('img');
+  document.querySelectorAll('a.shot-zoom').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      big.src = a.href;
+      big.alt = a.querySelector('img').alt;
+      dlg.showModal();
+      dlg.scrollTop = 0;
+    });
+  });
+  dlg.addEventListener('click', function () { dlg.close(); });
 })();
 </script>
 </body>
