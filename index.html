@@ -376,13 +376,13 @@ section{scroll-margin-top:var(--header-offset,80px)}
    "mainEntity": {
     "@id": "https://gohan.cat/#projectes"
    },
-   "dateModified": "2026-12-10T12:00:00+01:00"
+   "dateModified": "2026-12-14T12:00:00+01:00"
   },
   {
    "@type": "ItemList",
    "@id": "https://gohan.cat/#projectes",
    "name": "Projectes",
-   "numberOfItems": 6,
+   "numberOfItems": 7,
    "itemListElement": [
     {
      "@type": "ListItem",
@@ -537,8 +537,55 @@ section{scroll-margin-top:var(--header-offset,80px)}
        "es"
       ]
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "VideoGame",
+      "@id": "https://gohan.cat/#projecte-kirari",
+      "name": "Kirari",
+      "url": "https://kirari.gohan.cat/",
+      "description": "Trencaclosques de llum i miralls en 3D: col·loca i gira peces perquè el raig arribi al cristall. 24 nivells en quatre mons i un mode lliure.",
+      "image": "https://gohan.cat/img/projectes/kirari.webp",
+      "author": {
+       "@id": "https://gohan.cat/#ivan-pico"
+      },
+      "creator": {
+       "@id": "https://gohan.cat/#ivan-pico"
+      },
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Web",
+      "gamePlatform": "Web browser"
+     }
     }
    ]
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://gohan.cat/#noticia-kirari",
+   "url": "https://gohan.cat/#noticia-kirari",
+   "headline": "Kirari: guia la llum amb miralls",
+   "datePublished": "2026-12-14T12:00:00+01:00",
+   "dateModified": "2026-12-14T12:00:00+01:00",
+   "inLanguage": "ca",
+   "author": {
+    "@id": "https://gohan.cat/#ivan-pico"
+   },
+   "publisher": {
+    "@id": "https://gohan.cat/#ivan-pico"
+   },
+   "image": "https://gohan.cat/img/projectes/kirari.webp",
+   "mainEntityOfPage": {
+    "@id": "https://gohan.cat/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://gohan.cat/#webpage"
+   },
+   "description": "Ja es pot jugar a Kirari, un joc de trencaclosques en 3D per al navegador on cal portar un raig de llum fins al cristall col·locant i girant miralls i altres peces.",
+   "about": {
+    "@id": "https://gohan.cat/#projecte-kirari"
+   }
   },
   {
    "@type": "BlogPosting",
@@ -1040,6 +1087,24 @@ section{scroll-margin-top:var(--header-offset,80px)}
             </div>
           </article>
         </li>
+        <li>
+          <article class="card">
+            <div class="card-shot"><img src="img/projectes/kirari-480.webp" srcset="img/projectes/kirari-480.webp 480w, img/projectes/kirari.webp 1200w" sizes="(min-width:1000px) 150px, (min-width:600px) 140px, 128px" width="480" height="300" loading="lazy" decoding="async" alt="Captura d'un nivell de Kirari amb el raig de llum arribant al cristall" data-i18n-attr="alt:shot.kr"></div>
+            <div class="card-top">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><path d="M4 29h23V9" fill="none" stroke="#C8372D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="m21 35 12-12" stroke="#3A332D" stroke-width="4" stroke-linecap="round"/><path d="M27 3v6m-5-4 3 4m7-4-3 4" stroke="#4F6B4C" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </div>
+              <span class="tag game" data-i18n="tag.game">Joc</span>
+            </div>
+            <h3>Kirari <small lang="ja">きらり</small></h3>
+            <p data-i18n="kr.card">Trencaclosques de llum i miralls en 3D: col·loca i gira peces perquè el raig arribi al cristall. 24 nivells en quatre mons i un mode lliure.</p>
+            <p class="domain">kirari.gohan.cat</p>
+            <div class="card-actions">
+              <a class="card-open" href="https://kirari.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.open">Obre l'app</span><span class="sr-only">: Kirari<span data-i18n="newtab"> (s'obre en una pestanya nova)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
+              <a class="card-news" href="#noticia-kirari"><span data-i18n="card.news">Llegeix la notícia</span><span class="sr-only">: Kirari</span></a>
+            </div>
+          </article>
+        </li>
       </ul>
     </div>
   </section>
@@ -1052,6 +1117,24 @@ section{scroll-margin-top:var(--header-offset,80px)}
         <p data-i18n="news.intro">Llançaments i novetats de cada projecte.</p>
       </div>
       <div class="posts">
+        <article class="post" id="noticia-kirari" aria-labelledby="nt-kr">
+          <div class="post-meta">
+            <time datetime="2026-12-14" data-i18n-date>14 de desembre de 2026</time>
+            <span class="post-project">Kirari</span>
+          </div>
+          <div class="post-body">
+            <h3 id="nt-kr" data-i18n="kr.title">Kirari: guia la llum amb miralls</h3>
+            <p data-i18n="kr.sum">Ja es pot jugar a Kirari, un joc de trencaclosques en 3D per al navegador on cal portar un raig de llum fins al cristall col·locant i girant miralls i altres peces.</p>
+            <details class="post-more">
+              <summary aria-describedby="nt-kr"><span class="when-closed" data-i18n="more">Llegeix més</span><span class="when-open" data-i18n="less">Amaga el text</span> <svg aria-hidden="true"><use href="#chev"/></svg></summary>
+              <div class="post-full">
+                <p data-i18n="kr.b1">Hi ha 24 nivells repartits en quatre mons (Prada, Desert de vidre, Bosc de colors i Temple flotant), que van afegint divisors, filtres de color, portals i interruptors. Cada nivell puntua d'una a tres estrelles segons les peces que fas servir, i el mode lliure permet experimentar sense objectiu.</p>
+                <p data-i18n="kr.b2">Es juga amb ratolí i teclat o amb pantalla tàctil (millor en horitzontal), en català, castellà o anglès. La música, els efectes i els gràfics es generen per codi, i el progrés es desa al navegador. Està fet amb TypeScript i Three.js, amb l'assistència de la IA (Claude).</p>
+                <a class="btn btn-ghost" href="https://kirari.gohan.cat/" target="_blank" rel="noopener"><span data-i18n="card.open">Obre l'app</span><span class="sr-only">: Kirari<span data-i18n="newtab"> (s'obre en una pestanya nova)</span></span> <svg aria-hidden="true"><use href="#ext"/></svg></a>
+              </div>
+            </details>
+          </div>
+        </article>
         <article class="post" id="noticia-estat-servidor" aria-labelledby="nt-st">
           <div class="post-meta">
             <time datetime="2026-12-10" data-i18n-date>10 de desembre de 2026</time>
@@ -1282,6 +1365,12 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'vc.card': "Web de lloguer d'una furgoneta camper des de Barcelona, amb tarifes per temporada, destinacions europees suggerides i un formulari de reserva que calcula el preu segons les dates.",
       'ia.card': "Panell web per veure com es fa servir Claude Code: consultes, cost, tokens, memòria cau, latència i previsió de despesa. La versió pública mostra dades pseudonimitzades.",
       'st.card': "Panell intern de monitorització que vigila les aplicacions i els webs d'un servidor propi: estat global d'un cop d'ull, gràfiques de 7 dies i avisos al mòbil. Lleuger i senzill, sense cap procés resident en memòria.",
+      'kr.card': "Trencaclosques de llum i miralls en 3D: col·loca i gira peces perquè el raig arribi al cristall. 24 nivells en quatre mons i un mode lliure.",
+      'kr.title': "Kirari: guia la llum amb miralls",
+      'kr.sum': "Ja es pot jugar a Kirari, un joc de trencaclosques en 3D per al navegador on cal portar un raig de llum fins al cristall col·locant i girant miralls i altres peces.",
+      'kr.b1': "Hi ha 24 nivells repartits en quatre mons (Prada, Desert de vidre, Bosc de colors i Temple flotant), que van afegint divisors, filtres de color, portals i interruptors. Cada nivell puntua d'una a tres estrelles segons les peces que fas servir, i el mode lliure permet experimentar sense objectiu.",
+      'kr.b2': "Es juga amb ratolí i teclat o amb pantalla tàctil (millor en horitzontal), en català, castellà o anglès. La música, els efectes i els gràfics es generen per codi, i el progrés es desa al navegador. Està fet amb TypeScript i Three.js, amb l'assistència de la IA (Claude).",
+      'shot.kr': "Captura d'un nivell de Kirari amb el raig de llum arribant al cristall",
       'mv.card': "Web d'una travel planner que dissenya viatges a mida: com funciona el servei, preguntes freqüents i un blog de destinacions. El client fa les seves pròpies reserves.",
       'shot.ow': "Captura de la pantalla de títol d'Overworking",
       'shot.cl': "Captura de la pantalla d'inici de Cost-Ledger",
@@ -1387,6 +1476,12 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'vc.card': "Web de alquiler de una furgoneta camper desde Barcelona, con tarifas por temporada, destinos europeos sugeridos y un formulario de reserva que calcula el precio según las fechas.",
       'ia.card': "Panel web para ver cómo se usa Claude Code: consultas, coste, tokens, caché, latencia y previsión de gasto. La versión pública muestra datos seudonimizados.",
       'st.card': "Panel interno de monitorización que vigila las aplicaciones y las webs de un servidor propio: estado global de un vistazo, gráficas de 7 días y avisos al móvil. Ligero y sencillo, sin nada residente en memoria.",
+      'kr.card': "Puzles de luz y espejos en 3D: coloca y gira piezas para que el haz llegue al cristal. 24 niveles en cuatro mundos y un modo libre.",
+      'kr.title': "Kirari: guía la luz con espejos",
+      'kr.sum': "Ya se puede jugar a Kirari, un juego de puzles en 3D para el navegador en el que hay que llevar un haz de luz hasta el cristal colocando y girando espejos y otras piezas.",
+      'kr.b1': "Hay 24 niveles repartidos en cuatro mundos (Pradera, Desierto de cristal, Bosque de colores y Templo flotante), que van añadiendo divisores, filtros de color, portales e interruptores. Cada nivel puntúa de una a tres estrellas según las piezas que usas, y el modo libre permite experimentar sin objetivo.",
+      'kr.b2': "Se juega con ratón y teclado o con pantalla táctil (mejor en horizontal), en catalán, castellano o inglés. La música, los efectos y los gráficos se generan por código, y el progreso se guarda en el navegador. Está hecho con TypeScript y Three.js, con la asistencia de la IA (Claude).",
+      'shot.kr': "Captura de un nivel de Kirari con el haz de luz llegando al cristal",
       'mv.card': "Web de una travel planner que diseña viajes a medida: cómo funciona el servicio, preguntas frecuentes y un blog de destinos. El cliente hace sus propias reservas.",
       'shot.ow': "Captura de la pantalla de título de Overworking",
       'shot.cl': "Captura de la pantalla de inicio de Cost-Ledger",
