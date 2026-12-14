@@ -992,6 +992,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
         <button type="button" data-filter="jocs" aria-pressed="false" data-i18n="filter.games">Juegos</button>
         <button type="button" data-filter="apps" aria-pressed="false" data-i18n="filter.apps">Aplicaciones</button>
         <button type="button" data-filter="webs" aria-pressed="false" data-i18n="filter.webs">Webs</button>
+        <button type="button" data-filter="ia" aria-pressed="false" data-i18n="filter.ia">Inteligencia artificial</button>
       </div>
       <ul class="grid">
         <li data-ordre="1" data-cat="jocs">
@@ -1012,7 +1013,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
             </div>
           </article>
         </li>
-        <li data-ordre="2" data-cat="apps">
+        <li data-ordre="2" data-cat="apps ia">
           <article class="card">
             <div class="card-shot"><img src="../img/projectes/ia-metrics-480.webp" srcset="../img/projectes/ia-metrics-480.webp 480w, ../img/projectes/ia-metrics.webp 1200w" sizes="(min-width:1000px) 150px, (min-width:600px) 140px, 128px" width="480" height="300" loading="lazy" decoding="async" alt="Captura del resumen del panel de ia-metrics" data-i18n-attr="alt:shot.ia"></div>
             <div class="card-top">
@@ -1020,6 +1021,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
                 <svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="26" rx="3.5" fill="#fff" stroke="#3A332D" stroke-width="2.2"/><g fill="none" stroke-width="3" stroke-linecap="round"><path d="M12 27v-6" stroke="#4F6B4C"/><path d="M20 27V13" stroke="#3A332D"/><path d="M28 27v-9" stroke="#C8372D"/></g></svg>
               </div>
               <span class="tag app" data-i18n="tag.app">Aplicación</span>
+              <span class="tag app" data-i18n="tag.ia">IA</span>
             </div>
             <h3>ia-metrics <small lang="ja">計測</small></h3>
             <p data-i18n="ia.card">Panel web para ver cómo se usa Claude Code: consultas, coste, tokens, caché, latencia y previsión de gasto. La versión pública muestra datos seudonimizados.</p>
@@ -1372,6 +1374,8 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'filter.games': "Jocs",
       'filter.apps': "Aplicacions",
       'filter.webs': "Webs",
+      'filter.ia': "Intel·ligència artificial",
+      'tag.ia': "IA",
       'tag.game': "Joc",
       'tag.app': "Aplicació",
       'tag.web': "Web",
@@ -1488,6 +1492,8 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'filter.games': "Juegos",
       'filter.apps': "Aplicaciones",
       'filter.webs': "Webs",
+      'filter.ia': "Inteligencia artificial",
+      'tag.ia': "IA",
       'tag.game': "Juego",
       'tag.app': "Aplicación",
       'tag.web': "Web",
