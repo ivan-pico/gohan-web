@@ -196,10 +196,15 @@ section{scroll-margin-top:var(--header-offset,80px)}
 .projects{background:linear-gradient(var(--cream),var(--bg))}
 .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.25rem}
 .filters[hidden]{display:none}
+.filters button{display:inline-flex;align-items:center;gap:.45rem}
+.filters svg{width:17px;height:17px;flex:none}
 .filters button{font:inherit;font-size:.92rem;font-weight:700;cursor:pointer;padding:.5rem 1.1rem;border-radius:999px;border:1.5px solid var(--pearl-2);background:var(--paper);color:var(--ink-soft);transition:background .2s,color .2s}
 .filters button:hover{color:var(--hanko);border-color:var(--hanko)}
 .filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .filters button:focus-visible{outline:3px solid var(--hanko);outline-offset:3px}
+.more{margin-top:1.75rem;text-align:center}
+.more[hidden]{display:none}
+.more button{font:inherit;font-weight:700;cursor:pointer}
 .grid{display:grid;gap:1rem;grid-template-columns:1fr;list-style:none;margin:0;padding:0}
 @media (min-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:1.25rem}}
 .card{
@@ -988,11 +993,11 @@ section{scroll-margin-top:var(--header-offset,80px)}
         <h2 id="projectes-title"><span data-i18n="projects.title">Proyectos</span> <span class="ja" lang="ja">プロジェクト</span></h2>
       </div>
       <div class="filters" role="group" aria-label="Tipo de proyecto" data-i18n-attr="aria-label:filter.label" hidden>
-        <button type="button" data-filter="" aria-pressed="true" data-i18n="filter.all">Todos</button>
-        <button type="button" data-filter="jocs" aria-pressed="false" data-i18n="filter.games">Juegos</button>
-        <button type="button" data-filter="apps" aria-pressed="false" data-i18n="filter.apps">Aplicaciones</button>
-        <button type="button" data-filter="webs" aria-pressed="false" data-i18n="filter.webs">Webs</button>
-        <button type="button" data-filter="ia" aria-pressed="false" data-i18n="filter.ia">Inteligencia artificial</button>
+        <button type="button" data-filter="" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg><span data-i18n="filter.all">Todos</span></button>
+        <button type="button" data-filter="jocs" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="5.5"/><path d="M7 10.5v4M5 12.5h4M15.5 13.5h.01M18 11.5h.01"/></svg><span data-i18n="filter.games">Juegos</span></button>
+        <button type="button" data-filter="apps" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg><span data-i18n="filter.apps">Aplicaciones</span></button>
+        <button type="button" data-filter="webs" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span data-i18n="filter.webs">Webs</span></button>
+        <button type="button" data-filter="ia" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4l1.8 5.2L18 11l-5.2 1.8L11 18l-1.8-5.2L4 11l5.2-1.8zM19 3v4M17 5h4M18 17v3M16.5 18.5h3"/></svg><span data-i18n="filter.ia">Inteligencia artificial</span></button>
       </div>
       <ul class="grid">
         <li data-ordre="1" data-cat="jocs">
@@ -1123,6 +1128,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
           </article>
         </li>
       </ul>
+      <p class="more" hidden><button type="button" class="btn btn-ghost" data-i18n="projects.more">Ver más proyectos</button></p>
     </div>
   </section>
 
@@ -1369,6 +1375,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'cat.label': 'Fes una moixaina al gat',
       'cat.hint': 'Psst… prova de fer-li una moixaina.',
       'projects.title': 'Projectes',
+      'projects.more': "Veure més projectes",
       'filter.label': "Tipus de projecte",
       'filter.all': "Tots",
       'filter.games': "Jocs",
@@ -1487,6 +1494,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'cat.label': 'Hazle una caricia al gato',
       'cat.hint': 'Psst… prueba a hacerle una caricia.',
       'projects.title': 'Proyectos',
+      'projects.more': "Ver más proyectos",
       'filter.label': "Tipo de proyecto",
       'filter.all': "Todos",
       'filter.games': "Juegos",
@@ -1687,13 +1695,32 @@ section{scroll-margin-top:var(--header-offset,80px)}
   var bar = document.querySelector('.filters');
   if (!bar) return;
   var cards = document.querySelectorAll('.grid > li');
+  var more = document.querySelector('.more');
+  var MAX = 6;
+  var filter = '';
+  // Mostra les targetes de la pestanya; sense «all», només les MAX primeres.
+  function show(all) {
+    var found = [];
+    cards.forEach(function (li) {
+      var match = !filter || li.getAttribute('data-cat').split(' ').indexOf(filter) >= 0;
+      if (match) found.push(li);
+      li.hidden = !match || (!all && found.length > MAX);
+    });
+    more.hidden = all || found.length <= MAX;
+    return found;
+  }
   bar.addEventListener('click', function (e) {
     var btn = e.target.closest('button');
     if (!btn) return;
-    var f = btn.getAttribute('data-filter');
+    filter = btn.getAttribute('data-filter');
     bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn); });
-    cards.forEach(function (li) { li.hidden = !!f && li.getAttribute('data-cat').split(' ').indexOf(f) < 0; });
+    show(false);
   });
+  more.addEventListener('click', function () {
+    var link = show(true)[MAX].querySelector('a');
+    if (link) link.focus({ preventScroll: true });
+  });
+  show(false);
   bar.hidden = false;
 })();
 </script>
