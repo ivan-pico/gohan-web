@@ -201,6 +201,9 @@ section{scroll-margin-top:var(--header-offset,80px)}
 .filters button:hover{color:var(--hanko);border-color:var(--hanko)}
 .filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .filters button:focus-visible{outline:3px solid var(--hanko);outline-offset:3px}
+.more{margin-top:1.75rem;text-align:center}
+.more[hidden]{display:none}
+.more button{font:inherit;font-weight:700;cursor:pointer}
 .grid{display:grid;gap:1rem;grid-template-columns:1fr;list-style:none;margin:0;padding:0}
 @media (min-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:1.25rem}}
 .card{
@@ -1124,6 +1127,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
           </article>
         </li>
       </ul>
+      <p class="more" hidden><button type="button" class="btn btn-ghost" data-i18n="projects.more">Veure més projectes</button></p>
     </div>
   </section>
 
@@ -1370,6 +1374,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'cat.label': 'Fes una moixaina al gat',
       'cat.hint': 'Psst… prova de fer-li una moixaina.',
       'projects.title': 'Projectes',
+      'projects.more': "Veure més projectes",
       'filter.label': "Tipus de projecte",
       'filter.all': "Tots",
       'filter.games': "Jocs",
@@ -1488,6 +1493,7 @@ section{scroll-margin-top:var(--header-offset,80px)}
       'cat.label': 'Hazle una caricia al gato',
       'cat.hint': 'Psst… prueba a hacerle una caricia.',
       'projects.title': 'Proyectos',
+      'projects.more': "Ver más proyectos",
       'filter.label': "Tipo de proyecto",
       'filter.all': "Todos",
       'filter.games': "Juegos",
@@ -1688,13 +1694,32 @@ section{scroll-margin-top:var(--header-offset,80px)}
   var bar = document.querySelector('.filters');
   if (!bar) return;
   var cards = document.querySelectorAll('.grid > li');
+  var more = document.querySelector('.more');
+  var MAX = 6;
+  var filter = '';
+  // Mostra les targetes de la pestanya; sense «all», només les MAX primeres.
+  function show(all) {
+    var found = [];
+    cards.forEach(function (li) {
+      var match = !filter || li.getAttribute('data-cat').split(' ').indexOf(filter) >= 0;
+      if (match) found.push(li);
+      li.hidden = !match || (!all && found.length > MAX);
+    });
+    more.hidden = all || found.length <= MAX;
+    return found;
+  }
   bar.addEventListener('click', function (e) {
     var btn = e.target.closest('button');
     if (!btn) return;
-    var f = btn.getAttribute('data-filter');
+    filter = btn.getAttribute('data-filter');
     bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn); });
-    cards.forEach(function (li) { li.hidden = !!f && li.getAttribute('data-cat').split(' ').indexOf(f) < 0; });
+    show(false);
   });
+  more.addEventListener('click', function () {
+    var link = show(true)[MAX].querySelector('a');
+    if (link) link.focus({ preventScroll: true });
+  });
+  show(false);
   bar.hidden = false;
 })();
 </script>
